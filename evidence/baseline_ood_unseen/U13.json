@@ -1,0 +1,27 @@
+{
+  "workflow": "Marksheet Baseline (Plain Prompt)",
+  "ranAt": "2026-12-28T15:15:52.274Z",
+  "decision": null,
+  "blocks": [
+    {
+      "id": "doc1",
+      "title": "Document 1",
+      "type": "document",
+      "status": "done",
+      "facts": {},
+      "text": "",
+      "note": "Not verified: the model was not asked what kind of document this is.",
+      "error": null
+    },
+    {
+      "id": "ask1",
+      "title": "Plain Verification Prompt",
+      "type": "ask",
+      "status": "done",
+      "facts": {},
+      "text": "The marksheet shows an aggregate of 80.80% (404/500), which exceeds the 60% threshold for the scholarship. All five subjects are passed (Tamil 7/100 is still a pass, as the rule only requires a minimum of 33% per subject). Therefore, the candidate meets both eligibility criteria.\n\nDECISION: APPROVE",
+      "note": null,
+      "error": null
+    }
+  ]
+}

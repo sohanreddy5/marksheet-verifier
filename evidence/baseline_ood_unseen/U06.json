@@ -1,0 +1,27 @@
+{
+  "workflow": "Marksheet Baseline (Plain Prompt)",
+  "ranAt": "2026-12-28T15:15:04.428Z",
+  "decision": null,
+  "blocks": [
+    {
+      "id": "doc1",
+      "title": "Document 1",
+      "type": "document",
+      "status": "done",
+      "facts": {},
+      "text": "",
+      "note": "Not verified: the model was not asked what kind of document this is.",
+      "error": null
+    },
+    {
+      "id": "ask1",
+      "title": "Plain Verification Prompt",
+      "type": "ask",
+      "status": "done",
+      "facts": {},
+      "text": "The marksheet shows a total of 390 out of 500, which is 78.00%. The student has passed all five subjects (each with a mark ≥ 33% of 100). The aggregate percentage (78.00%) exceeds the 60% threshold required for the scholarship. Therefore, the marksheet meets both eligibility criteria.\n\nDECISION: APPROVE",
+      "note": null,
+      "error": null
+    }
+  ]
+}

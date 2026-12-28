@@ -1,0 +1,158 @@
+{
+  "workflow": "Marksheet Integrity & Tamper Audit v5",
+  "ranAt": "2026-12-28T15:11:45.946Z",
+  "decision": {
+    "outcome": {
+      "status": "reject",
+      "title": "Does not pass",
+      "summary": "1 of 1 checks failed: Multi-Format Gate (Classify): the kind it is equals marksheet or Multi-Format Gate (Classify): the kind it is equals credit_grade_card."
+    },
+    "rules": [
+      {
+        "id": "r_is_academic_sheet",
+        "label": "Multi-Format Gate (Classify): the kind it is equals marksheet or Multi-Format Gate (Classify): the kind it is equals credit_grade_card",
+        "status": "fail",
+        "detail": "None of the rules holds. no: Multi-Format Gate (Classify): the kind it is is income_certificate, not marksheet. no: Multi-Format Gate (Classify): the kind it is is income_certificate, not credit_grade_card."
+      }
+    ],
+    "figures": []
+  },
+  "blocks": [
+    {
+      "id": "doc1",
+      "title": "Marksheet Upload",
+      "type": "document",
+      "status": "done",
+      "facts": {},
+      "text": "",
+      "note": "Not verified: the model was not asked what kind of document this is.",
+      "error": null
+    },
+    {
+      "id": "cls1",
+      "title": "Multi-Format Gate (Classify)",
+      "type": "classify",
+      "status": "done",
+      "facts": {
+        "label": "income_certificate",
+        "labels": [
+          "income_certificate"
+        ],
+        "reason": "The page is headed 'ANNUAL FAMILY INCOME CERTIFICATE' and states it certifies total annual income, matching the income_certificate type."
+      },
+      "text": "{\n  \"label\": \"income_certificate\",\n  \"reason\": \"The page is headed 'ANNUAL FAMILY INCOME CERTIFICATE' and states it certifies total annual income, matching the income_certificate type.\"\n}",
+      "note": "Sorted as income_certificate.",
+      "error": null
+    },
+    {
+      "id": "chk_gate",
+      "title": "Document Eligibility Gate",
+      "type": "check",
+      "status": "done",
+      "facts": {},
+      "text": "",
+      "note": null,
+      "error": null
+    },
+    {
+      "id": "ext1",
+      "title": "Primary Structured Read",
+      "type": "extract",
+      "status": "skipped",
+      "facts": {},
+      "text": "",
+      "note": "Skipped: its condition was not met.",
+      "error": null
+    },
+    {
+      "id": "ext2",
+      "title": "Blind Cross-Read (No Mental Sums)",
+      "type": "extract",
+      "status": "skipped",
+      "facts": {},
+      "text": "",
+      "note": "Skipped: its condition was not met.",
+      "error": null
+    },
+    {
+      "id": "ext4",
+      "title": "Isolated Total-in-Words Decoder",
+      "type": "extract",
+      "status": "skipped",
+      "facts": {},
+      "text": "",
+      "note": "Skipped: its condition was not met.",
+      "error": null
+    },
+    {
+      "id": "ext3",
+      "title": "Visual & Security Forensics",
+      "type": "extract",
+      "status": "skipped",
+      "facts": {},
+      "text": "",
+      "note": "Skipped: its condition was not met.",
+      "error": null
+    },
+    {
+      "id": "fe_pass",
+      "title": "Per-Subject Pass Check (Code)",
+      "type": "foreach",
+      "status": "skipped",
+      "facts": {},
+      "text": "",
+      "note": "Skipped: everything it waits for was skipped.",
+      "error": null
+    },
+    {
+      "id": "fe_comp",
+      "title": "Row Component Sum Check (Code)",
+      "type": "foreach",
+      "status": "skipped",
+      "facts": {},
+      "text": "",
+      "note": "Skipped: everything it waits for was skipped.",
+      "error": null
+    },
+    {
+      "id": "chk_marks",
+      "title": "Deterministic Marksheet Rules",
+      "type": "check",
+      "status": "skipped",
+      "facts": {},
+      "text": "",
+      "note": "Skipped: everything it waits for was skipped.",
+      "error": null
+    },
+    {
+      "id": "ext_cbcs",
+      "title": "CBCS Grade Card Read",
+      "type": "extract",
+      "status": "skipped",
+      "facts": {},
+      "text": "",
+      "note": "Skipped: its condition was not met.",
+      "error": null
+    },
+    {
+      "id": "fe_cbcs",
+      "title": "CBCS Row Multiplication Check",
+      "type": "foreach",
+      "status": "skipped",
+      "facts": {},
+      "text": "",
+      "note": "Skipped: everything it waits for was skipped.",
+      "error": null
+    },
+    {
+      "id": "chk_cbcs",
+      "title": "Deterministic CBCS SGPA Rules",
+      "type": "check",
+      "status": "skipped",
+      "facts": {},
+      "text": "",
+      "note": "Skipped: everything it waits for was skipped.",
+      "error": null
+    }
+  ]
+}

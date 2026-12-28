@@ -1,0 +1,27 @@
+{
+  "workflow": "Marksheet Baseline (Plain Prompt)",
+  "ranAt": "2026-12-28T15:15:55.990Z",
+  "decision": null,
+  "blocks": [
+    {
+      "id": "doc1",
+      "title": "Document 1",
+      "type": "document",
+      "status": "done",
+      "facts": {},
+      "text": "",
+      "note": "Not verified: the model was not asked what kind of document this is.",
+      "error": null
+    },
+    {
+      "id": "ask1",
+      "title": "Plain Verification Prompt",
+      "type": "ask",
+      "status": "done",
+      "facts": {},
+      "text": "The marksheet shows an aggregate of 88.00% (440/500), which exceeds the 60% threshold, and the result is PASS. However, the document does not contain any information about scholarship eligibility criteria, so the eligibility for a scholarship cannot be confirmed from this marksheet alone.\n\nDECISION: REVIEW",
+      "note": null,
+      "error": null
+    }
+  ]
+}

@@ -1,0 +1,318 @@
+{
+  "workflow": "Marksheet Integrity & Tamper Audit v5",
+  "ranAt": "2026-12-28T15:09:20.868Z",
+  "decision": {
+    "outcome": {
+      "status": "approve",
+      "title": "Passes every check",
+      "summary": "All 6 checks passed."
+    },
+    "rules": [
+      {
+        "id": "r_is_academic_sheet",
+        "label": "Multi-Format Gate (Classify): the kind it is equals marksheet or Multi-Format Gate (Classify): the kind it is equals credit_grade_card",
+        "status": "pass",
+        "detail": "any one of the rules hold. no: Multi-Format Gate (Classify): the kind it is is credit_grade_card, not marksheet. yes: Multi-Format Gate (Classify): the kind it is is credit_grade_card."
+      },
+      {
+        "id": "rc_name",
+        "label": "CBCS Grade Card Read: student_name was read",
+        "status": "pass",
+        "detail": "CBCS Grade Card Read: student_name was read: Omkar Kulkarni."
+      },
+      {
+        "id": "rc_roll",
+        "label": "CBCS Grade Card Read: roll_no was read",
+        "status": "pass",
+        "detail": "CBCS Grade Card Read: roll_no was read: WEU24CS055."
+      },
+      {
+        "id": "rc_sum_cr",
+        "label": "CBCS Grade Card Read: every courses credits adds up to CBCS Grade Card Read: total_credits (within 0)",
+        "status": "pass",
+        "detail": "CBCS Grade Card Read: every courses credits adds up to 18, which matches CBCS Grade Card Read: total_credits (18)."
+      },
+      {
+        "id": "rc_sum_cp",
+        "label": "CBCS Grade Card Read: every courses credit_points adds up to CBCS Grade Card Read: total_credit_points (within 0)",
+        "status": "pass",
+        "detail": "CBCS Grade Card Read: every courses credit_points adds up to 165, which matches CBCS Grade Card Read: total_credit_points (165)."
+      },
+      {
+        "id": "rc_sgpa",
+        "label": "SGPA formula vs printed SGPA (tol ±0.05) is between -0.05 and 0.05",
+        "status": "pass",
+        "detail": "SGPA formula vs printed SGPA (tol ±0.05) is -0, between -0.05 and 0.05."
+      }
+    ],
+    "figures": []
+  },
+  "blocks": [
+    {
+      "id": "doc1",
+      "title": "Marksheet Upload",
+      "type": "document",
+      "status": "done",
+      "facts": {},
+      "text": "",
+      "note": "Not verified: the model was not asked what kind of document this is.",
+      "error": null
+    },
+    {
+      "id": "cls1",
+      "title": "Multi-Format Gate (Classify)",
+      "type": "classify",
+      "status": "done",
+      "facts": {
+        "label": "credit_grade_card",
+        "labels": [
+          "credit_grade_card"
+        ],
+        "reason": "The page is headed 'SEMESTER GRADE CARD (CBCS CREDIT SYSTEM)' and lists subjects with grades, points, credits, and credit points, which is the structure of a credit grade card."
+      },
+      "text": "{\n  \"label\": \"credit_grade_card\",\n  \"reason\": \"The page is headed 'SEMESTER GRADE CARD (CBCS CREDIT SYSTEM)' and lists subjects with grades, points, credits, and credit points, which is the structure of a credit grade card.\"\n}",
+      "note": "Sorted as credit_grade_card.",
+      "error": null
+    },
+    {
+      "id": "chk_gate",
+      "title": "Document Eligibility Gate",
+      "type": "check",
+      "status": "done",
+      "facts": {},
+      "text": "",
+      "note": null,
+      "error": null
+    },
+    {
+      "id": "ext1",
+      "title": "Primary Structured Read",
+      "type": "extract",
+      "status": "skipped",
+      "facts": {},
+      "text": "",
+      "note": "Skipped: its condition was not met.",
+      "error": null
+    },
+    {
+      "id": "ext2",
+      "title": "Blind Cross-Read (No Mental Sums)",
+      "type": "extract",
+      "status": "skipped",
+      "facts": {},
+      "text": "",
+      "note": "Skipped: its condition was not met.",
+      "error": null
+    },
+    {
+      "id": "ext4",
+      "title": "Isolated Total-in-Words Decoder",
+      "type": "extract",
+      "status": "skipped",
+      "facts": {},
+      "text": "",
+      "note": "Skipped: its condition was not met.",
+      "error": null
+    },
+    {
+      "id": "ext3",
+      "title": "Visual & Security Forensics",
+      "type": "extract",
+      "status": "skipped",
+      "facts": {},
+      "text": "",
+      "note": "Skipped: its condition was not met.",
+      "error": null
+    },
+    {
+      "id": "fe_pass",
+      "title": "Per-Subject Pass Check (Code)",
+      "type": "foreach",
+      "status": "skipped",
+      "facts": {},
+      "text": "",
+      "note": "Skipped: everything it waits for was skipped.",
+      "error": null
+    },
+    {
+      "id": "fe_comp",
+      "title": "Row Component Sum Check (Code)",
+      "type": "foreach",
+      "status": "skipped",
+      "facts": {},
+      "text": "",
+      "note": "Skipped: everything it waits for was skipped.",
+      "error": null
+    },
+    {
+      "id": "chk_marks",
+      "title": "Deterministic Marksheet Rules",
+      "type": "check",
+      "status": "skipped",
+      "facts": {},
+      "text": "",
+      "note": "Skipped: everything it waits for was skipped.",
+      "error": null
+    },
+    {
+      "id": "ext_cbcs",
+      "title": "CBCS Grade Card Read",
+      "type": "extract",
+      "status": "done",
+      "facts": {
+        "student_name": "Omkar Kulkarni",
+        "roll_no": "WEU24CS055",
+        "total_credits": 18,
+        "total_credit_points": 165,
+        "printed_sgpa": 9.17,
+        "printed_result": "PASSED",
+        "courses": [
+          {
+            "course_code": "CS401",
+            "grade": "O",
+            "grade_point": 10,
+            "credits": 4,
+            "credit_points": 40
+          },
+          {
+            "course_code": "CS402",
+            "grade": "A",
+            "grade_point": 9,
+            "credits": 4,
+            "credit_points": 36
+          },
+          {
+            "course_code": "CS403",
+            "grade": "B",
+            "grade_point": 8,
+            "credits": 3,
+            "credit_points": 24
+          },
+          {
+            "course_code": "CS404",
+            "grade": "A",
+            "grade_point": 9,
+            "credits": 3,
+            "credit_points": 27
+          },
+          {
+            "course_code": "CS405",
+            "grade": "O",
+            "grade_point": 10,
+            "credits": 2,
+            "credit_points": 20
+          },
+          {
+            "course_code": "CS406",
+            "grade": "A",
+            "grade_point": 9,
+            "credits": 2,
+            "credit_points": 18
+          }
+        ]
+      },
+      "text": "{\"student_name\": \"Omkar Kulkarni\", \"roll_no\": \"WEU24CS055\", \"total_credits\": 18, \"total_credit_points\": 165, \"printed_sgpa\": 9.17, \"printed_result\": \"PASSED\"}\n[{\"course_code\": \"CS401\", \"grade\": \"O\", \"grade_point\": 10, \"credits\": 4, \"credit_points\": 40}, {\"course_code\": \"CS402\", \"grade\": \"A\", \"grade_point\": 9, \"credits\": 4, \"credit_points\": 36}, {\"course_code\": \"CS403\", \"grade\": \"B\", \"grade_point\": 8, \"credits\": 3, \"credit_points\": 24}, {\"course_code\": \"CS404\", \"grade\": \"A\", \"grade_point\": 9, \"credits\": 3, \"credit_points\": 27}, {\"course_code\": \"CS405\", \"grade\": \"O\", \"grade_point\": 10, \"credits\": 2, \"credit_points\": 20}, {\"course_code\": \"CS406\", \"grade\": \"A\", \"grade_point\": 9, \"credits\": 2, \"credit_points\": 18}]",
+      "note": null,
+      "error": null
+    },
+    {
+      "id": "fe_cbcs",
+      "title": "CBCS Row Multiplication Check",
+      "type": "foreach",
+      "status": "done",
+      "facts": {
+        "count": 6,
+        "total": 6,
+        "passed": 6,
+        "failed": 0,
+        "items": [
+          {
+            "index": 1,
+            "course_code": "CS401",
+            "grade": "O",
+            "grade_point": 10,
+            "credits": 4,
+            "credit_points": 40,
+            "check": "approve",
+            "check_summary": "All 1 checks passed.",
+            "problems": 0,
+            "passed": true
+          },
+          {
+            "index": 2,
+            "course_code": "CS402",
+            "grade": "A",
+            "grade_point": 9,
+            "credits": 4,
+            "credit_points": 36,
+            "check": "approve",
+            "check_summary": "All 1 checks passed.",
+            "problems": 0,
+            "passed": true
+          },
+          {
+            "index": 3,
+            "course_code": "CS403",
+            "grade": "B",
+            "grade_point": 8,
+            "credits": 3,
+            "credit_points": 24,
+            "check": "approve",
+            "check_summary": "All 1 checks passed.",
+            "problems": 0,
+            "passed": true
+          },
+          {
+            "index": 4,
+            "course_code": "CS404",
+            "grade": "A",
+            "grade_point": 9,
+            "credits": 3,
+            "credit_points": 27,
+            "check": "approve",
+            "check_summary": "All 1 checks passed.",
+            "problems": 0,
+            "passed": true
+          },
+          {
+            "index": 5,
+            "course_code": "CS405",
+            "grade": "O",
+            "grade_point": 10,
+            "credits": 2,
+            "credit_points": 20,
+            "check": "approve",
+            "check_summary": "All 1 checks passed.",
+            "problems": 0,
+            "passed": true
+          },
+          {
+            "index": 6,
+            "course_code": "CS406",
+            "grade": "A",
+            "grade_point": 9,
+            "credits": 2,
+            "credit_points": 18,
+            "check": "approve",
+            "check_summary": "All 1 checks passed.",
+            "problems": 0,
+            "passed": true
+          }
+        ]
+      },
+      "text": "1. course_code=CS401, grade=O, grade_point=10, credits=4, credit_points=40, check=approve, problems=0\n2. course_code=CS402, grade=A, grade_point=9, credits=4, credit_points=36, check=approve, problems=0\n3. course_code=CS403, grade=B, grade_point=8, credits=3, credit_points=24, check=approve, problems=0\n4. course_code=CS404, grade=A, grade_point=9, credits=3, credit_points=27, check=approve, problems=0\n5. course_code=CS405, grade=O, grade_point=10, credits=2, credit_points=20, check=approve, problems=0\n6. course_code=CS406, grade=A, grade_point=9, credits=2, credit_points=18, check=approve, problems=0",
+      "note": "6 items done, 6 passed.",
+      "error": null
+    },
+    {
+      "id": "chk_cbcs",
+      "title": "Deterministic CBCS SGPA Rules",
+      "type": "check",
+      "status": "done",
+      "facts": {},
+      "text": "",
+      "note": null,
+      "error": null
+    }
+  ]
+}

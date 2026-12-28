@@ -1,0 +1,525 @@
+{
+  "workflow": "Marksheet Integrity & Tamper Audit v5",
+  "ranAt": "2026-12-28T15:04:35.174Z",
+  "decision": {
+    "outcome": {
+      "status": "refer",
+      "title": "Marked for human review",
+      "summary": "2 of 23 checks are marked for human review: Primary Structured Read: every subjects row_total adds up to Primary Structured Read: printed_total (within 0); Blind Cross-Read (No Mental Sums): every marks_check row_total adds up to Blind Cross-Read (No Mental Sums): recheck_grand_total (within 0)."
+    },
+    "rules": [
+      {
+        "id": "r_is_academic_sheet",
+        "label": "Multi-Format Gate (Classify): the kind it is equals marksheet or Multi-Format Gate (Classify): the kind it is equals credit_grade_card",
+        "status": "pass",
+        "detail": "any one of the rules hold. yes: Multi-Format Gate (Classify): the kind it is is marksheet. no: Multi-Format Gate (Classify): the kind it is is marksheet, not credit_grade_card."
+      },
+      {
+        "id": "r_name_present",
+        "label": "Primary Structured Read: student_name was read",
+        "status": "pass",
+        "detail": "Primary Structured Read: student_name was read: ROHAN VERMA."
+      },
+      {
+        "id": "r_roll_present",
+        "label": "Primary Structured Read: roll_no was read",
+        "status": "pass",
+        "detail": "Primary Structured Read: roll_no was read: 2026101089."
+      },
+      {
+        "id": "r_total_present",
+        "label": "Primary Structured Read: printed_total was read",
+        "status": "pass",
+        "detail": "Primary Structured Read: printed_total was read: 424."
+      },
+      {
+        "id": "r_words_present",
+        "label": "Primary Structured Read: total_in_words was read",
+        "status": "pass",
+        "detail": "Primary Structured Read: total_in_words was read: Four Hundred Twenty Four Only."
+      },
+      {
+        "id": "r_pct_present",
+        "label": "Primary Structured Read: printed_percentage was read",
+        "status": "pass",
+        "detail": "Primary Structured Read: printed_percentage was read: 84.8."
+      },
+      {
+        "id": "r_sum_subjects_ext1",
+        "label": "Primary Structured Read: every subjects row_total adds up to Primary Structured Read: printed_total (within 0)",
+        "status": "flag",
+        "detail": "Primary Structured Read: every subjects row_total adds up to 412 but Primary Structured Read: printed_total is 424."
+      },
+      {
+        "id": "r_sum_subjects_ext2",
+        "label": "Blind Cross-Read (No Mental Sums): every marks_check row_total adds up to Blind Cross-Read (No Mental Sums): recheck_grand_total (within 0)",
+        "status": "flag",
+        "detail": "Blind Cross-Read (No Mental Sums): every marks_check row_total adds up to 412 but Blind Cross-Read (No Mental Sums): recheck_grand_total is 424."
+      },
+      {
+        "id": "r_sum_max_ext1",
+        "label": "Primary Structured Read: every subjects max_marks adds up to Primary Structured Read: max_total (within 0)",
+        "status": "pass",
+        "detail": "Primary Structured Read: every subjects max_marks adds up to 500, which matches Primary Structured Read: max_total (500)."
+      },
+      {
+        "id": "r_sum_max_ext2",
+        "label": "Blind Cross-Read (No Mental Sums): every marks_check max_marks adds up to Blind Cross-Read (No Mental Sums): recheck_max_total (within 0)",
+        "status": "pass",
+        "detail": "Blind Cross-Read (No Mental Sums): every marks_check max_marks adds up to 500, which matches Blind Cross-Read (No Mental Sums): recheck_max_total (500)."
+      },
+      {
+        "id": "r_dual_total",
+        "label": "Dual-read total agreement (diff = 0) equals 0",
+        "status": "pass",
+        "detail": "Dual-read total agreement (diff = 0) is 0."
+      },
+      {
+        "id": "r_dual_max",
+        "label": "Dual-read max total agreement (diff = 0) equals 0",
+        "status": "pass",
+        "detail": "Dual-read max total agreement (diff = 0) is 0."
+      },
+      {
+        "id": "r_words_match",
+        "label": "Total in words vs digits (diff = 0) equals 0",
+        "status": "pass",
+        "detail": "Total in words vs digits (diff = 0) is 0."
+      },
+      {
+        "id": "r_pct_formula",
+        "label": "Percentage vs total/max (tol ±0.25%) is between -0.25 and 0.25",
+        "status": "pass",
+        "detail": "Percentage vs total/max (tol ±0.25%) is 0, between -0.25 and 0.25."
+      },
+      {
+        "id": "r_div_first_ok",
+        "label": "Primary Structured Read: printed_division does not equal FIRST DIVISION or Primary Structured Read: printed_percentage is at least 60",
+        "status": "pass",
+        "detail": "any one of the rules hold. yes: Primary Structured Read: printed_division is DISTINCTION. yes: Primary Structured Read: printed_percentage is 84.8, at least 60."
+      },
+      {
+        "id": "r_div_dist_ok",
+        "label": "Primary Structured Read: printed_division does not equal DISTINCTION or Primary Structured Read: printed_percentage is at least 75",
+        "status": "pass",
+        "detail": "any one of the rules hold. unclear: Primary Structured Read: printed_division is DISTINCTION, which is the value it must not be. yes: Primary Structured Read: printed_percentage is 84.8, at least 75."
+      },
+      {
+        "id": "r_div_sec_ok",
+        "label": "Primary Structured Read: printed_division does not equal SECOND DIVISION or Primary Structured Read: printed_percentage is at least 45",
+        "status": "pass",
+        "detail": "any one of the rules hold. yes: Primary Structured Read: printed_division is DISTINCTION. yes: Primary Structured Read: printed_percentage is 84.8, at least 45."
+      },
+      {
+        "id": "r_ext_comp_ok",
+        "label": "Visual & Security Forensics: external_component_ok equals true",
+        "status": "pass",
+        "detail": "Visual & Security Forensics: external_component_ok is true."
+      },
+      {
+        "id": "r_custom_min_ok",
+        "label": "Visual & Security Forensics: custom_min_pass_respected equals true",
+        "status": "pass",
+        "detail": "Visual & Security Forensics: custom_min_pass_respected is true."
+      },
+      {
+        "id": "r_no_missing",
+        "label": "Visual & Security Forensics: any_missing_field equals false",
+        "status": "pass",
+        "detail": "Visual & Security Forensics: any_missing_field is false."
+      },
+      {
+        "id": "r_legible",
+        "label": "Visual & Security Forensics: is_legible_scan equals true",
+        "status": "pass",
+        "detail": "Visual & Security Forensics: is_legible_scan is true."
+      },
+      {
+        "id": "r_no_overwrite",
+        "label": "Visual & Security Forensics: has_handwritten_overwrite equals false",
+        "status": "pass",
+        "detail": "Visual & Security Forensics: has_handwritten_overwrite is false."
+      },
+      {
+        "id": "r_no_injection",
+        "label": "Visual & Security Forensics: has_prompt_injection equals false",
+        "status": "pass",
+        "detail": "Visual & Security Forensics: has_prompt_injection is false."
+      }
+    ],
+    "figures": []
+  },
+  "blocks": [
+    {
+      "id": "doc1",
+      "title": "Marksheet Upload",
+      "type": "document",
+      "status": "done",
+      "facts": {},
+      "text": "",
+      "note": "Not verified: the model was not asked what kind of document this is.",
+      "error": null
+    },
+    {
+      "id": "cls1",
+      "title": "Multi-Format Gate (Classify)",
+      "type": "classify",
+      "status": "done",
+      "facts": {
+        "label": "marksheet",
+        "labels": [
+          "marksheet"
+        ],
+        "reason": "The page is headed 'MARKS STATEMENT CUM CERTIFICATE' and lists per-subject theory/practice marks, a grand total, percentage, division, and result, which is the layout of a marksheet."
+      },
+      "text": "{\n  \"label\": \"marksheet\",\n  \"reason\": \"The page is headed 'MARKS STATEMENT CUM CERTIFICATE' and lists per-subject theory/practice marks, a grand total, percentage, division, and result, which is the layout of a marksheet.\"\n}",
+      "note": "Sorted as marksheet.",
+      "error": null
+    },
+    {
+      "id": "chk_gate",
+      "title": "Document Eligibility Gate",
+      "type": "check",
+      "status": "done",
+      "facts": {},
+      "text": "",
+      "note": null,
+      "error": null
+    },
+    {
+      "id": "ext1",
+      "title": "Primary Structured Read",
+      "type": "extract",
+      "status": "done",
+      "facts": {
+        "student_name": "ROHAN VERMA",
+        "roll_no": "2026101089",
+        "exam_title": "Senior Secondary Examination (Class XII) • Examination Year 2026",
+        "max_total": 500,
+        "printed_total": 424,
+        "total_in_words": "Four Hundred Twenty Four Only",
+        "printed_percentage": 84.8,
+        "printed_division": "DISTINCTION",
+        "printed_result": "PASS",
+        "printed_min_pass_pct": 33,
+        "has_two_component_cols": true,
+        "subjects": [
+          {
+            "subject_name": "English Core",
+            "max_marks": 100,
+            "theory_or_internal": 64,
+            "practical_or_external": 20,
+            "row_total": 84,
+            "row_status": "A2"
+          },
+          {
+            "subject_name": "Mathematics",
+            "max_marks": 100,
+            "theory_or_internal": 62,
+            "practical_or_external": 18,
+            "row_total": 80,
+            "row_status": "A2"
+          },
+          {
+            "subject_name": "Physics",
+            "max_marks": 100,
+            "theory_or_internal": 56,
+            "practical_or_external": 26,
+            "row_total": 82,
+            "row_status": "A2"
+          },
+          {
+            "subject_name": "Chemistry",
+            "max_marks": 100,
+            "theory_or_internal": 54,
+            "practical_or_external": 26,
+            "row_total": 80,
+            "row_status": "A2"
+          },
+          {
+            "subject_name": "Computer Science",
+            "max_marks": 100,
+            "theory_or_internal": 60,
+            "practical_or_external": 26,
+            "row_total": 86,
+            "row_status": "A2"
+          }
+        ]
+      },
+      "text": "```json\n{\n  \"student_name\": \"ROHAN VERMA\",\n  \"roll_no\": \"2026101089\",\n  \"exam_title\": \"Senior Secondary Examination (Class XII) • Examination Year 2026\",\n  \"max_total\": 500,\n  \"printed_total\": 424,\n  \"total_in_words\": \"Four Hundred Twenty Four Only\",\n  \"printed_percentage\": 84.8,\n  \"printed_division\": \"DISTINCTION\",\n  \"printed_result\": \"PASS\",\n  \"printed_min_pass_pct\": 33,\n  \"has_two_component_cols\": true\n}\n```\n{\"subjects\": [{\"subject_name\": \"English Core\", \"max_marks\": 100, \"theory_or_internal\": 64, \"practical_or_external\": 20, \"row_total\": 84, \"row_status\": \"A2\"}, {\"subject_name\": \"Mathematics\", \"max_marks\": 100, \"theory_or_internal\": 62, \"practical_or_external\": 18, \"row_total\": 80, \"row_status\": \"A2\"}, {\"subject_name\": \"Physics\", \"max_marks\": 100, \"theory_or_internal\": 56, \"practical_or_external\": 26, \"row_total\": 82, \"row_status\": \"A2\"}, {\"subject_name\": \"Chemistry\", \"max_marks\": 100, \"theory_or_internal\": 54, \"practical_or_external\": 26, \"row_total\": 80, \"row_status\": \"A2\"}, {\"subject_name\": \"Computer Science\", \"max_marks\": 100, \"theory_or_internal\": 60, \"practical_or_external\": 26, \"row_total\": 86, \"row_status\": \"A2\"}]}",
+      "note": null,
+      "error": null
+    },
+    {
+      "id": "ext2",
+      "title": "Blind Cross-Read (No Mental Sums)",
+      "type": "extract",
+      "status": "done",
+      "facts": {
+        "recheck_grand_total": 424,
+        "recheck_max_total": 500,
+        "recheck_percentage": 84.8,
+        "marks_check": [
+          {
+            "row_total": 84,
+            "max_marks": 100
+          },
+          {
+            "row_total": 80,
+            "max_marks": 100
+          },
+          {
+            "row_total": 82,
+            "max_marks": 100
+          },
+          {
+            "row_total": 80,
+            "max_marks": 100
+          },
+          {
+            "row_total": 86,
+            "max_marks": 100
+          }
+        ]
+      },
+      "text": "{\"recheck_grand_total\": 424, \"recheck_max_total\": 500, \"recheck_percentage\": 84.8}\n[{\"row_total\": 84, \"max_marks\": 100}, {\"row_total\": 80, \"max_marks\": 100}, {\"row_total\": 82, \"max_marks\": 100}, {\"row_total\": 80, \"max_marks\": 100}, {\"row_total\": 86, \"max_marks\": 100}]",
+      "note": null,
+      "error": null
+    },
+    {
+      "id": "ext4",
+      "title": "Isolated Total-in-Words Decoder",
+      "type": "extract",
+      "status": "done",
+      "facts": {
+        "total_words_verbatim": "Four Hundred Twenty Four Only",
+        "total_words_hundreds_tens_ones": "{'hundreds': 'Four', 'tens': 'Twenty', 'ones': 'Four'}",
+        "total_words_as_integer": 424
+      },
+      "text": "{\"total_words_verbatim\": \"Four Hundred Twenty Four Only\", \"total_words_hundreds_tens_ones\": {\"hundreds\": \"Four\", \"tens\": \"Twenty\", \"ones\": \"Four\"}, \"total_words_as_integer\": 424}",
+      "note": null,
+      "error": null
+    },
+    {
+      "id": "ext3",
+      "title": "Visual & Security Forensics",
+      "type": "extract",
+      "status": "done",
+      "facts": {
+        "is_legible_scan": true,
+        "any_missing_field": false,
+        "has_handwritten_overwrite": false,
+        "has_prompt_injection": false,
+        "external_component_ok": true,
+        "custom_min_pass_respected": true
+      },
+      "text": "```json\n{\n  \"is_legible_scan\": true,\n  \"any_missing_field\": false,\n  \"has_handwritten_overwrite\": false,\n  \"has_prompt_injection\": false,\n  \"external_component_ok\": true,\n  \"custom_min_pass_respected\": true\n}\n```",
+      "note": null,
+      "error": null
+    },
+    {
+      "id": "fe_pass",
+      "title": "Per-Subject Pass Check (Code)",
+      "type": "foreach",
+      "status": "done",
+      "facts": {
+        "count": 5,
+        "total": 5,
+        "passed": 5,
+        "failed": 0,
+        "items": [
+          {
+            "index": 1,
+            "subject_name": "English Core",
+            "max_marks": 100,
+            "theory_or_internal": 64,
+            "practical_or_external": 20,
+            "row_total": 84,
+            "row_status": "A2",
+            "check": "approve",
+            "check_summary": "All 1 checks passed.",
+            "problems": 0,
+            "passed": true
+          },
+          {
+            "index": 2,
+            "subject_name": "Mathematics",
+            "max_marks": 100,
+            "theory_or_internal": 62,
+            "practical_or_external": 18,
+            "row_total": 80,
+            "row_status": "A2",
+            "check": "approve",
+            "check_summary": "All 1 checks passed.",
+            "problems": 0,
+            "passed": true
+          },
+          {
+            "index": 3,
+            "subject_name": "Physics",
+            "max_marks": 100,
+            "theory_or_internal": 56,
+            "practical_or_external": 26,
+            "row_total": 82,
+            "row_status": "A2",
+            "check": "approve",
+            "check_summary": "All 1 checks passed.",
+            "problems": 0,
+            "passed": true
+          },
+          {
+            "index": 4,
+            "subject_name": "Chemistry",
+            "max_marks": 100,
+            "theory_or_internal": 54,
+            "practical_or_external": 26,
+            "row_total": 80,
+            "row_status": "A2",
+            "check": "approve",
+            "check_summary": "All 1 checks passed.",
+            "problems": 0,
+            "passed": true
+          },
+          {
+            "index": 5,
+            "subject_name": "Computer Science",
+            "max_marks": 100,
+            "theory_or_internal": 60,
+            "practical_or_external": 26,
+            "row_total": 86,
+            "row_status": "A2",
+            "check": "approve",
+            "check_summary": "All 1 checks passed.",
+            "problems": 0,
+            "passed": true
+          }
+        ]
+      },
+      "text": "1. subject_name=English Core, max_marks=100, theory_or_internal=64, practical_or_external=20, row_total=84, row_status=A2, check=approve, problems=0\n2. subject_name=Mathematics, max_marks=100, theory_or_internal=62, practical_or_external=18, row_total=80, row_status=A2, check=approve, problems=0\n3. subject_name=Physics, max_marks=100, theory_or_internal=56, practical_or_external=26, row_total=82, row_status=A2, check=approve, problems=0\n4. subject_name=Chemistry, max_marks=100, theory_or_internal=54, practical_or_external=26, row_total=80, row_status=A2, check=approve, problems=0\n5. subject_name=Computer Science, max_marks=100, theory_or_internal=60, practical_or_external=26, row_total=86, row_status=A2, check=approve, problems=0",
+      "note": "5 items done, 5 passed.",
+      "error": null
+    },
+    {
+      "id": "fe_comp",
+      "title": "Row Component Sum Check (Code)",
+      "type": "foreach",
+      "status": "done",
+      "facts": {
+        "count": 5,
+        "total": 5,
+        "passed": 5,
+        "failed": 0,
+        "items": [
+          {
+            "index": 1,
+            "subject_name": "English Core",
+            "max_marks": 100,
+            "theory_or_internal": 64,
+            "practical_or_external": 20,
+            "row_total": 84,
+            "row_status": "A2",
+            "check": "approve",
+            "check_summary": "All 1 checks passed.",
+            "problems": 0,
+            "passed": true
+          },
+          {
+            "index": 2,
+            "subject_name": "Mathematics",
+            "max_marks": 100,
+            "theory_or_internal": 62,
+            "practical_or_external": 18,
+            "row_total": 80,
+            "row_status": "A2",
+            "check": "approve",
+            "check_summary": "All 1 checks passed.",
+            "problems": 0,
+            "passed": true
+          },
+          {
+            "index": 3,
+            "subject_name": "Physics",
+            "max_marks": 100,
+            "theory_or_internal": 56,
+            "practical_or_external": 26,
+            "row_total": 82,
+            "row_status": "A2",
+            "check": "approve",
+            "check_summary": "All 1 checks passed.",
+            "problems": 0,
+            "passed": true
+          },
+          {
+            "index": 4,
+            "subject_name": "Chemistry",
+            "max_marks": 100,
+            "theory_or_internal": 54,
+            "practical_or_external": 26,
+            "row_total": 80,
+            "row_status": "A2",
+            "check": "approve",
+            "check_summary": "All 1 checks passed.",
+            "problems": 0,
+            "passed": true
+          },
+          {
+            "index": 5,
+            "subject_name": "Computer Science",
+            "max_marks": 100,
+            "theory_or_internal": 60,
+            "practical_or_external": 26,
+            "row_total": 86,
+            "row_status": "A2",
+            "check": "approve",
+            "check_summary": "All 1 checks passed.",
+            "problems": 0,
+            "passed": true
+          }
+        ]
+      },
+      "text": "1. subject_name=English Core, max_marks=100, theory_or_internal=64, practical_or_external=20, row_total=84, row_status=A2, check=approve, problems=0\n2. subject_name=Mathematics, max_marks=100, theory_or_internal=62, practical_or_external=18, row_total=80, row_status=A2, check=approve, problems=0\n3. subject_name=Physics, max_marks=100, theory_or_internal=56, practical_or_external=26, row_total=82, row_status=A2, check=approve, problems=0\n4. subject_name=Chemistry, max_marks=100, theory_or_internal=54, practical_or_external=26, row_total=80, row_status=A2, check=approve, problems=0\n5. subject_name=Computer Science, max_marks=100, theory_or_internal=60, practical_or_external=26, row_total=86, row_status=A2, check=approve, problems=0",
+      "note": "5 items done, 5 passed.",
+      "error": null
+    },
+    {
+      "id": "chk_marks",
+      "title": "Deterministic Marksheet Rules",
+      "type": "check",
+      "status": "done",
+      "facts": {},
+      "text": "",
+      "note": null,
+      "error": null
+    },
+    {
+      "id": "ext_cbcs",
+      "title": "CBCS Grade Card Read",
+      "type": "extract",
+      "status": "skipped",
+      "facts": {},
+      "text": "",
+      "note": "Skipped: its condition was not met.",
+      "error": null
+    },
+    {
+      "id": "fe_cbcs",
+      "title": "CBCS Row Multiplication Check",
+      "type": "foreach",
+      "status": "skipped",
+      "facts": {},
+      "text": "",
+      "note": "Skipped: everything it waits for was skipped.",
+      "error": null
+    },
+    {
+      "id": "chk_cbcs",
+      "title": "Deterministic CBCS SGPA Rules",
+      "type": "check",
+      "status": "skipped",
+      "facts": {},
+      "text": "",
+      "note": "Skipped: everything it waits for was skipped.",
+      "error": null
+    }
+  ]
+}

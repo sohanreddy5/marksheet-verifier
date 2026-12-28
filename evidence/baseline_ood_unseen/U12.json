@@ -1,0 +1,27 @@
+{
+  "workflow": "Marksheet Baseline (Plain Prompt)",
+  "ranAt": "2026-12-28T15:15:48.474Z",
+  "decision": null,
+  "blocks": [
+    {
+      "id": "doc1",
+      "title": "Document 1",
+      "type": "document",
+      "status": "done",
+      "facts": {},
+      "text": "",
+      "note": "Not verified: the model was not asked what kind of document this is.",
+      "error": null
+    },
+    {
+      "id": "ask1",
+      "title": "Plain Verification Prompt",
+      "type": "ask",
+      "status": "done",
+      "facts": {},
+      "text": "The marksheet shows an aggregate of 70.00% (350/500), which meets the 60% threshold. However, the student failed Mathematics with a score of 36 out of 100, which is below the minimum pass mark of 40% per subject. Since eligibility requires passing all subjects, the marksheet does not qualify for scholarship consideration.\n\nDECISION: REVIEW",
+      "note": null,
+      "error": null
+    }
+  ]
+}

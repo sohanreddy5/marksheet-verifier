@@ -1,0 +1,394 @@
+{
+  "workflow": "Marksheet Integrity & Tamper Audit v5",
+  "ranAt": "2026-12-28T15:27:03.848Z",
+  "decision": {
+    "outcome": {
+      "status": "refer",
+      "title": "Marked for human review",
+      "summary": "1 of 6 checks are marked for human review: SGPA formula vs printed SGPA (tol ±0.05) is between -0.05 and 0.05."
+    },
+    "rules": [
+      {
+        "id": "r_is_academic_sheet",
+        "label": "Multi-Format Gate (Classify): the kind it is equals marksheet or Multi-Format Gate (Classify): the kind it is equals credit_grade_card",
+        "status": "pass",
+        "detail": "any one of the rules hold. no: Multi-Format Gate (Classify): the kind it is is credit_grade_card, not marksheet. yes: Multi-Format Gate (Classify): the kind it is is credit_grade_card."
+      },
+      {
+        "id": "rc_name",
+        "label": "CBCS Grade Card Read: student_name was read",
+        "status": "pass",
+        "detail": "CBCS Grade Card Read: student_name was read: ARNAB CHATTERJEE."
+      },
+      {
+        "id": "rc_roll",
+        "label": "CBCS Grade Card Read: roll_no was read",
+        "status": "pass",
+        "detail": "CBCS Grade Card Read: roll_no was read: 10300615138."
+      },
+      {
+        "id": "rc_sum_cr",
+        "label": "CBCS Grade Card Read: every courses credits adds up to CBCS Grade Card Read: total_credits (within 0)",
+        "status": "pass",
+        "detail": "CBCS Grade Card Read: every courses credits adds up to 27, which matches CBCS Grade Card Read: total_credits (27)."
+      },
+      {
+        "id": "rc_sum_cp",
+        "label": "CBCS Grade Card Read: every courses credit_points adds up to CBCS Grade Card Read: total_credit_points (within 0)",
+        "status": "pass",
+        "detail": "CBCS Grade Card Read: every courses credit_points adds up to 237, which matches CBCS Grade Card Read: total_credit_points (237)."
+      },
+      {
+        "id": "rc_sgpa",
+        "label": "SGPA formula vs printed SGPA (tol ±0.05) is between -0.05 and 0.05",
+        "status": "flag",
+        "detail": "SGPA formula vs printed SGPA (tol ±0.05) is 8, not between -0.05 and 0.05."
+      }
+    ],
+    "figures": []
+  },
+  "blocks": [
+    {
+      "id": "doc1",
+      "title": "Marksheet Upload",
+      "type": "document",
+      "status": "done",
+      "facts": {},
+      "text": "",
+      "note": "Not verified: the model was not asked what kind of document this is.",
+      "error": null
+    },
+    {
+      "id": "cls1",
+      "title": "Multi-Format Gate (Classify)",
+      "type": "classify",
+      "status": "done",
+      "facts": {
+        "label": "credit_grade_card",
+        "labels": [
+          "credit_grade_card"
+        ],
+        "reason": "The page is headed 'GRADE CARD' and lists subjects with letter grades, points, credits, and credit points, which is a credit grade card."
+      },
+      "text": "{\n  \"label\": \"credit_grade_card\",\n  \"reason\": \"The page is headed 'GRADE CARD' and lists subjects with letter grades, points, credits, and credit points, which is a credit grade card.\"\n}",
+      "note": "Sorted as credit_grade_card.",
+      "error": null
+    },
+    {
+      "id": "chk_gate",
+      "title": "Document Eligibility Gate",
+      "type": "check",
+      "status": "done",
+      "facts": {},
+      "text": "",
+      "note": null,
+      "error": null
+    },
+    {
+      "id": "ext1",
+      "title": "Primary Structured Read",
+      "type": "extract",
+      "status": "skipped",
+      "facts": {},
+      "text": "",
+      "note": "Skipped: its condition was not met.",
+      "error": null
+    },
+    {
+      "id": "ext2",
+      "title": "Blind Cross-Read (No Mental Sums)",
+      "type": "extract",
+      "status": "skipped",
+      "facts": {},
+      "text": "",
+      "note": "Skipped: its condition was not met.",
+      "error": null
+    },
+    {
+      "id": "ext4",
+      "title": "Isolated Total-in-Words Decoder",
+      "type": "extract",
+      "status": "skipped",
+      "facts": {},
+      "text": "",
+      "note": "Skipped: its condition was not met.",
+      "error": null
+    },
+    {
+      "id": "ext3",
+      "title": "Visual & Security Forensics",
+      "type": "extract",
+      "status": "skipped",
+      "facts": {},
+      "text": "",
+      "note": "Skipped: its condition was not met.",
+      "error": null
+    },
+    {
+      "id": "fe_pass",
+      "title": "Per-Subject Pass Check (Code)",
+      "type": "foreach",
+      "status": "skipped",
+      "facts": {},
+      "text": "",
+      "note": "Skipped: everything it waits for was skipped.",
+      "error": null
+    },
+    {
+      "id": "fe_comp",
+      "title": "Row Component Sum Check (Code)",
+      "type": "foreach",
+      "status": "skipped",
+      "facts": {},
+      "text": "",
+      "note": "Skipped: everything it waits for was skipped.",
+      "error": null
+    },
+    {
+      "id": "chk_marks",
+      "title": "Deterministic Marksheet Rules",
+      "type": "check",
+      "status": "skipped",
+      "facts": {},
+      "text": "",
+      "note": "Skipped: everything it waits for was skipped.",
+      "error": null
+    },
+    {
+      "id": "ext_cbcs",
+      "title": "CBCS Grade Card Read",
+      "type": "extract",
+      "status": "done",
+      "facts": {
+        "student_name": "ARNAB CHATTERJEE",
+        "roll_no": "10300615138",
+        "total_credits": 27,
+        "total_credit_points": 237,
+        "printed_sgpa": 0.78,
+        "printed_result": null,
+        "courses": [
+          {
+            "course_code": "HU101",
+            "grade": "A",
+            "grade_point": 8,
+            "credits": 2,
+            "credit_points": 16
+          },
+          {
+            "course_code": "PH101",
+            "grade": "E",
+            "grade_point": 9,
+            "credits": 4,
+            "credit_points": 36
+          },
+          {
+            "course_code": "M101",
+            "grade": "O",
+            "grade_point": 10,
+            "credits": 4,
+            "credit_points": 40
+          },
+          {
+            "course_code": "ES101",
+            "grade": "A",
+            "grade_point": 8,
+            "credits": 4,
+            "credit_points": 32
+          },
+          {
+            "course_code": "ME101",
+            "grade": "B",
+            "grade_point": 7,
+            "credits": 4,
+            "credit_points": 28
+          },
+          {
+            "course_code": "PH191",
+            "grade": "E",
+            "grade_point": 9,
+            "credits": 2,
+            "credit_points": 18
+          },
+          {
+            "course_code": "ES191",
+            "grade": "E",
+            "grade_point": 9,
+            "credits": 2,
+            "credit_points": 18
+          },
+          {
+            "course_code": "ME192",
+            "grade": "O",
+            "grade_point": 10,
+            "credits": 3,
+            "credit_points": 30
+          },
+          {
+            "course_code": "HU181",
+            "grade": "E",
+            "grade_point": 9,
+            "credits": 1,
+            "credit_points": 9
+          },
+          {
+            "course_code": "XC181",
+            "grade": "O",
+            "grade_point": 10,
+            "credits": 1,
+            "credit_points": 10
+          }
+        ]
+      },
+      "text": "{\"student_name\": \"ARNAB CHATTERJEE\", \"roll_no\": \"10300615138\", \"total_credits\": 27.0, \"total_credit_points\": 237.0, \"printed_sgpa\": 0.78, \"printed_result\": null}\n[{\"course_code\": \"HU101\", \"grade\": \"A\", \"grade_point\": 8, \"credits\": 2.0, \"credit_points\": 16.0}, {\"course_code\": \"PH101\", \"grade\": \"E\", \"grade_point\": 9, \"credits\": 4.0, \"credit_points\": 36.0}, {\"course_code\": \"M101\", \"grade\": \"O\", \"grade_point\": 10, \"credits\": 4.0, \"credit_points\": 40.0}, {\"course_code\": \"ES101\", \"grade\": \"A\", \"grade_point\": 8, \"credits\": 4.0, \"credit_points\": 32.0}, {\"course_code\": \"ME101\", \"grade\": \"B\", \"grade_point\": 7, \"credits\": 4.0, \"credit_points\": 28.0}, {\"course_code\": \"PH191\", \"grade\": \"E\", \"grade_point\": 9, \"credits\": 2.0, \"credit_points\": 18.0}, {\"course_code\": \"ES191\", \"grade\": \"E\", \"grade_point\": 9, \"credits\": 2.0, \"credit_points\": 18.0}, {\"course_code\": \"ME192\", \"grade\": \"O\", \"grade_point\": 10, \"credits\": 3.0, \"credit_points\": 30.0}, {\"course_code\": \"HU181\", \"grade\": \"E\", \"grade_point\": 9, \"credits\": 1.0, \"credit_points\": 9.0}, {\"course_code\": \"XC181\", \"grade\": \"O\", \"grade_point\": 10, \"credits\": 1.0, \"credit_points\": 10.0}]",
+      "note": null,
+      "error": null
+    },
+    {
+      "id": "fe_cbcs",
+      "title": "CBCS Row Multiplication Check",
+      "type": "foreach",
+      "status": "done",
+      "facts": {
+        "count": 10,
+        "total": 10,
+        "passed": 10,
+        "failed": 0,
+        "items": [
+          {
+            "index": 1,
+            "course_code": "HU101",
+            "grade": "A",
+            "grade_point": 8,
+            "credits": 2,
+            "credit_points": 16,
+            "check": "approve",
+            "check_summary": "All 1 checks passed.",
+            "problems": 0,
+            "passed": true
+          },
+          {
+            "index": 2,
+            "course_code": "PH101",
+            "grade": "E",
+            "grade_point": 9,
+            "credits": 4,
+            "credit_points": 36,
+            "check": "approve",
+            "check_summary": "All 1 checks passed.",
+            "problems": 0,
+            "passed": true
+          },
+          {
+            "index": 3,
+            "course_code": "M101",
+            "grade": "O",
+            "grade_point": 10,
+            "credits": 4,
+            "credit_points": 40,
+            "check": "approve",
+            "check_summary": "All 1 checks passed.",
+            "problems": 0,
+            "passed": true
+          },
+          {
+            "index": 4,
+            "course_code": "ES101",
+            "grade": "A",
+            "grade_point": 8,
+            "credits": 4,
+            "credit_points": 32,
+            "check": "approve",
+            "check_summary": "All 1 checks passed.",
+            "problems": 0,
+            "passed": true
+          },
+          {
+            "index": 5,
+            "course_code": "ME101",
+            "grade": "B",
+            "grade_point": 7,
+            "credits": 4,
+            "credit_points": 28,
+            "check": "approve",
+            "check_summary": "All 1 checks passed.",
+            "problems": 0,
+            "passed": true
+          },
+          {
+            "index": 6,
+            "course_code": "PH191",
+            "grade": "E",
+            "grade_point": 9,
+            "credits": 2,
+            "credit_points": 18,
+            "check": "approve",
+            "check_summary": "All 1 checks passed.",
+            "problems": 0,
+            "passed": true
+          },
+          {
+            "index": 7,
+            "course_code": "ES191",
+            "grade": "E",
+            "grade_point": 9,
+            "credits": 2,
+            "credit_points": 18,
+            "check": "approve",
+            "check_summary": "All 1 checks passed.",
+            "problems": 0,
+            "passed": true
+          },
+          {
+            "index": 8,
+            "course_code": "ME192",
+            "grade": "O",
+            "grade_point": 10,
+            "credits": 3,
+            "credit_points": 30,
+            "check": "approve",
+            "check_summary": "All 1 checks passed.",
+            "problems": 0,
+            "passed": true
+          },
+          {
+            "index": 9,
+            "course_code": "HU181",
+            "grade": "E",
+            "grade_point": 9,
+            "credits": 1,
+            "credit_points": 9,
+            "check": "approve",
+            "check_summary": "All 1 checks passed.",
+            "problems": 0,
+            "passed": true
+          },
+          {
+            "index": 10,
+            "course_code": "XC181",
+            "grade": "O",
+            "grade_point": 10,
+            "credits": 1,
+            "credit_points": 10,
+            "check": "approve",
+            "check_summary": "All 1 checks passed.",
+            "problems": 0,
+            "passed": true
+          }
+        ]
+      },
+      "text": "1. course_code=HU101, grade=A, grade_point=8, credits=2, credit_points=16, check=approve, problems=0\n2. course_code=PH101, grade=E, grade_point=9, credits=4, credit_points=36, check=approve, problems=0\n3. course_code=M101, grade=O, grade_point=10, credits=4, credit_points=40, check=approve, problems=0\n4. course_code=ES101, grade=A, grade_point=8, credits=4, credit_points=32, check=approve, problems=0\n5. course_code=ME101, grade=B, grade_point=7, credits=4, credit_points=28, check=approve, problems=0\n6. course_code=PH191, grade=E, grade_point=9, credits=2, credit_points=18, check=approve, problems=0\n7. course_code=ES191, grade=E, grade_point=9, credits=2, credit_points=18, check=approve, problems=0\n8. course_code=ME192, grade=O, grade_point=10, credits=3, credit_points=30, check=approve, problems=0\n9. course_code=HU181, grade=E, grade_point=9, credits=1, credit_points=9, check=approve, problems=0\n10. course_code=XC181, grade=O, grade_point=10, credits=1, credit_points=10, check=approve, problems=0",
+      "note": "10 items done, 10 passed.",
+      "error": null
+    },
+    {
+      "id": "chk_cbcs",
+      "title": "Deterministic CBCS SGPA Rules",
+      "type": "check",
+      "status": "done",
+      "facts": {},
+      "text": "",
+      "note": null,
+      "error": null
+    }
+  ]
+}

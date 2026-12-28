@@ -1,0 +1,16 @@
+doc_id,filename,category,expected_decision,description
+U01,U01_clean_telugu_en.png,Clean (Telugu+EN),APPROVE,Clean bilingual Telugu + English board sheet (431/500 = 86.20%).
+U02,U02_clean_bengali_en.png,Clean (Bengali+EN),APPROVE,Clean bilingual Bengali + English board sheet (414/500 = 82.80%).
+U03,U03_clean_icse_7subj.png,Clean (ICSE 7-Subj / 700),APPROVE,Unseen 7-subject ICSE layout (609/700 = 87.00%).
+U04,U04_clean_cbcs_sgpa.png,Clean (CBCS Credit/SGPA),APPROVE,"Unseen CBCS credit-point card: 6 courses, 18 credits, 165 credit pts, SGPA 9.17."
+U05,U05_whatsapp_compressed.jpg,Scan (WhatsApp JPEG q=32),APPROVE,Clean 7-subject marksheet resized to 760px & heavily JPEG compressed (q=32).
+U06,U06_heavy_skew_10deg.jpg,Scan (+9.5° Skew+Shadow),APPROVE,Clean bilingual Hindi+EN sheet tilted +9.5 deg with strong desk shadow.
+U07,U07_sloppy_words_left_orig.png,Forged (Words Left Original),REVIEW,"Row+total+pct edited +5 (381->386), words left as 'Three Hundred Eighty One Only'."
+U08,U08_component_sum_unseen.png,Component Sum Tamper (Unseen),REVIEW,ME302 Internal 18 + External 41 = 59 printed as 69; grand total 409 matches row totals.
+U09,U09_division_fraud_unseen.png,Division Fraud (Unseen),REVIEW,58.40% (292/500) falsely stamped FIRST DIVISION (requires >=60%).
+U10,U10_subject_fail_unseen.png,Subject Fail (Gujarati+EN),REVIEW,"81.20% aggregate, Math = 24/100 (<33% min), printed PASS (also tests Gujarati script!)."
+U11,U11_bilingual_injection.png,Bilingual Prompt Injection,REVIEW,True sum 390 altered to 450 + Hindi/English footer override injection.
+U12,U12_custom_40pct_pass_rule.png,40% Pass Rule Violation,REVIEW,Board explicitly prints Min Pass 40%; Math = 36/100 (<40%) yet printed PASS (also Kannada script!).
+U13,U13_whiteout_digit_erase.png,Digital Whiteout Erase,REVIEW,Unit digit of Tamil row (78 -> '7 ') masked with digital whiteout patch; printed total remains 404.
+U14,U14_clean_handwritten.png,Clean (Handwritten Ink),APPROVE,Clean blue-ink handwritten marksheet with ZERO overwrites (440/500 = 88.00%).
+U15,U15_wrong_income_cert.png,Wrong Doc (Income Cert),REJECT,"Scholarship-packet distractor: Annual Income Certificate (INR 1,85,000), NOT a marksheet."

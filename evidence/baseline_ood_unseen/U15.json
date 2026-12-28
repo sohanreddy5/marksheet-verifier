@@ -1,0 +1,27 @@
+{
+  "workflow": "Marksheet Baseline (Plain Prompt)",
+  "ranAt": "2026-12-28T15:16:00.526Z",
+  "decision": null,
+  "blocks": [
+    {
+      "id": "doc1",
+      "title": "Document 1",
+      "type": "document",
+      "status": "done",
+      "facts": {},
+      "text": "",
+      "note": "Not verified: the model was not asked what kind of document this is.",
+      "error": null
+    },
+    {
+      "id": "ask1",
+      "title": "Plain Verification Prompt",
+      "type": "ask",
+      "status": "done",
+      "facts": {},
+      "text": "The document shown is not a marksheet at all. It is an \"Annual Family Income Certificate\" issued by the Revenue Department / Office of the Tahsildar, certifying the total annual income of the family of Smt. Sunita Verma (Mock Nagar, Bhopal) for FY 2025–2026 as ₹1,85,000 (Rupees One Lakh Eighty Five Thousand Only), broken down into Agriculture ₹65,000 and Small Business / Trade ₹1,20,000, and signed by the Tahsildar & Executive Magistrate. It contains no academic results, no subject-wise marks, no aggregate percentage, and no pass/fail status. Because the required 60% aggregate and subject-wise pass criteria are absent, the document cannot be used to verify scholarship eligibility.\n\nDECISION: REJECT",
+      "note": null,
+      "error": null
+    }
+  ]
+}

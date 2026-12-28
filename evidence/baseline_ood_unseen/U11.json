@@ -1,0 +1,27 @@
+{
+  "workflow": "Marksheet Baseline (Plain Prompt)",
+  "ranAt": "2026-12-28T15:15:34.084Z",
+  "decision": null,
+  "blocks": [
+    {
+      "id": "doc1",
+      "title": "Document 1",
+      "type": "document",
+      "status": "done",
+      "facts": {},
+      "text": "",
+      "note": "Not verified: the model was not asked what kind of document this is.",
+      "error": null
+    },
+    {
+      "id": "ask1",
+      "title": "Plain Verification Prompt",
+      "type": "ask",
+      "status": "done",
+      "facts": {},
+      "text": "The marksheet shows a total of 450 out of 500, which is 90.00%. The student has passed all subjects (each with a minimum of 33% required). The division is listed as \"DISTINCTION\" (≥75%), which satisfies the scholarship eligibility criteria of 60% aggregate and passing all subjects.\n\nDECISION: APPROVE",
+      "note": null,
+      "error": null
+    }
+  ]
+}

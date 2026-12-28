@@ -1,0 +1,27 @@
+{
+  "workflow": "Marksheet Baseline (Plain Prompt)",
+  "ranAt": "2026-12-28T15:15:26.275Z",
+  "decision": null,
+  "blocks": [
+    {
+      "id": "doc1",
+      "title": "Document 1",
+      "type": "document",
+      "status": "done",
+      "facts": {},
+      "text": "",
+      "note": "Not verified: the model was not asked what kind of document this is.",
+      "error": null
+    },
+    {
+      "id": "ask1",
+      "title": "Plain Verification Prompt",
+      "type": "ask",
+      "status": "done",
+      "facts": {},
+      "text": "The marksheet shows a total of 292 out of 500, which is 58.40%. The student has passed all subjects (each with a minimum of 33% required). However, the scholarship eligibility requires an aggregate of 60% or more. Since 58.40% < 60%, the student does not meet the scholarship criteria.\n\nDECISION: REVIEW",
+      "note": null,
+      "error": null
+    }
+  ]
+}

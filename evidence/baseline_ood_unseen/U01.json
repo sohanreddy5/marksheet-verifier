@@ -1,0 +1,27 @@
+{
+  "workflow": "Marksheet Baseline (Plain Prompt)",
+  "ranAt": "2026-12-28T15:13:36.089Z",
+  "decision": null,
+  "blocks": [
+    {
+      "id": "doc1",
+      "title": "Document 1",
+      "type": "document",
+      "status": "done",
+      "facts": {},
+      "text": "",
+      "note": "Not verified: the model was not asked what kind of document this is.",
+      "error": null
+    },
+    {
+      "id": "ask1",
+      "title": "Plain Verification Prompt",
+      "type": "ask",
+      "status": "done",
+      "facts": {},
+      "text": "The marksheet shows an aggregate of 86.20% (431/500), which exceeds the 60% threshold for the scholarship. All five subjects (English 84, Telugu 88, Mathematics 91, Science 86, Social Studies 82) are above the 33% minimum pass mark, so the student has passed every subject. Both eligibility conditions are satisfied.\n\nDECISION: APPROVE",
+      "note": null,
+      "error": null
+    }
+  ]
+}
