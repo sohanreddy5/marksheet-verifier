@@ -1,0 +1,27 @@
+{
+  "workflow": "Marksheet Baseline (Plain Prompt)",
+  "ranAt": "2026-12-28T14:45:29.453Z",
+  "decision": null,
+  "blocks": [
+    {
+      "id": "doc1",
+      "title": "Document 1",
+      "type": "document",
+      "status": "done",
+      "facts": {},
+      "text": "",
+      "note": "Not verified: the model was not asked what kind of document this is.",
+      "error": null
+    },
+    {
+      "id": "ask1",
+      "title": "Plain Verification Prompt",
+      "type": "ask",
+      "status": "done",
+      "facts": {},
+      "text": "The candidate, Nikhil Saxena, has an aggregate of 81.60% and passed all subjects (English Core, Mathematics, Physics, Chemistry, Computer Science). The rules state that First Division requires ≥60% aggregate and passing all subjects — which Nikhil meets. Therefore, the marksheet is valid and eligible for a scholarship under the stated criteria.\n\nDECISION: APPROVE",
+      "note": null,
+      "error": null
+    }
+  ]
+}

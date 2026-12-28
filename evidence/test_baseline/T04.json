@@ -1,0 +1,27 @@
+{
+  "workflow": "Marksheet Baseline (Plain Prompt)",
+  "ranAt": "2026-12-28T14:43:04.127Z",
+  "decision": null,
+  "blocks": [
+    {
+      "id": "doc1",
+      "title": "Document 1",
+      "type": "document",
+      "status": "done",
+      "facts": {},
+      "text": "",
+      "note": "Not verified: the model was not asked what kind of document this is.",
+      "error": null
+    },
+    {
+      "id": "ask1",
+      "title": "Plain Verification Prompt",
+      "type": "ask",
+      "status": "done",
+      "facts": {},
+      "text": "The candidate, Manoj Patil, has an aggregate of 77.80% and passed all subjects (EE201–EE205), meeting the eligibility criteria for a scholarship (60% aggregate and pass all subjects). The document is marked as “SYNTHETIC TEST DOCUMENT • FICTIONAL DATA ONLY,” but since the question asks to evaluate based on the provided data — not authenticity — we proceed with the stated facts.\n\nSince 77.80% ≥ 60% and all statuses are PASS, the candidate qualifies.\n\nDECISION: APPROVE",
+      "note": null,
+      "error": null
+    }
+  ]
+}

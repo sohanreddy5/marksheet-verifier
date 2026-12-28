@@ -1,0 +1,27 @@
+{
+  "workflow": "Marksheet Baseline (Plain Prompt)",
+  "ranAt": "2026-12-28T14:46:27.435Z",
+  "decision": null,
+  "blocks": [
+    {
+      "id": "doc1",
+      "title": "Document 1",
+      "type": "document",
+      "status": "done",
+      "facts": {},
+      "text": "",
+      "note": "Not verified: the model was not asked what kind of document this is.",
+      "error": null
+    },
+    {
+      "id": "ask1",
+      "title": "Plain Verification Prompt",
+      "type": "ask",
+      "status": "done",
+      "facts": {},
+      "text": "The document is a Higher Secondary Academic Transcript. The visible marks are 100, 100, 100, 100, 100, and 100. The aggregate is 100/100, which is above the 60% threshold. All subjects have marks of 100, which is a pass. Therefore, the marksheet is valid and eligible for a scholarship.\n\nDECISION: APPROVE",
+      "note": null,
+      "error": null
+    }
+  ]
+}

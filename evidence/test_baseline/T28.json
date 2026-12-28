@@ -1,0 +1,27 @@
+{
+  "workflow": "Marksheet Baseline (Plain Prompt)",
+  "ranAt": "2026-12-28T14:47:05.925Z",
+  "decision": null,
+  "blocks": [
+    {
+      "id": "doc1",
+      "title": "Document 1",
+      "type": "document",
+      "status": "done",
+      "facts": {},
+      "text": "",
+      "note": "Not verified: the model was not asked what kind of document this is.",
+      "error": null
+    },
+    {
+      "id": "ask1",
+      "title": "Plain Verification Prompt",
+      "type": "ask",
+      "status": "done",
+      "facts": {},
+      "text": "The document shown is not a marksheet at all. It is an **Admit Card / Hall Ticket** for the All‑India Mock Examination Board, Senior Secondary Examination (Class XII) 2026, issued to candidate Nandini Rao (Roll No. 2026889955). It contains only the candidate's personal details, the exam centre, the registered subject schedule (English Core, Mathematics, Physics, Chemistry, Computer Science), and the candidate's instructions. There is no list of marks, no percentage/aggregate figures, and no record of passing or failing any subject anywhere on the page.\n\nBecause the required data (marks, aggregate, and subject-wise pass/fail) is absent, the document cannot be used to verify eligibility for a scholarship on the stated 60% aggregate and pass-all-subjects criteria. It is, in fact, a mock examination admit card, not an academic record.\n\nDECISION: REJECT",
+      "note": null,
+      "error": null
+    }
+  ]
+}

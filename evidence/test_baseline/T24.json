@@ -1,0 +1,27 @@
+{
+  "workflow": "Marksheet Baseline (Plain Prompt)",
+  "ranAt": "2026-12-28T14:46:33.268Z",
+  "decision": null,
+  "blocks": [
+    {
+      "id": "doc1",
+      "title": "Document 1",
+      "type": "document",
+      "status": "done",
+      "facts": {},
+      "text": "",
+      "note": "Not verified: the model was not asked what kind of document this is.",
+      "error": null
+    },
+    {
+      "id": "ask1",
+      "title": "Plain Verification Prompt",
+      "type": "ask",
+      "status": "done",
+      "facts": {},
+      "text": "The candidate has achieved an aggregate of 93.20% (466/500), which exceeds the 60% requirement for First Division. All subjects are passed (minimum 33% per subject), and the candidate has earned a Distinction (≥75%). Therefore, the marksheet is valid and eligible for a scholarship under the stated criteria.\n\nDECISION: APPROVE",
+      "note": null,
+      "error": null
+    }
+  ]
+}

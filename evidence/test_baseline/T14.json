@@ -1,0 +1,27 @@
+{
+  "workflow": "Marksheet Baseline (Plain Prompt)",
+  "ranAt": "2026-12-28T14:44:17.875Z",
+  "decision": null,
+  "blocks": [
+    {
+      "id": "doc1",
+      "title": "Document 1",
+      "type": "document",
+      "status": "done",
+      "facts": {},
+      "text": "",
+      "note": "Not verified: the model was not asked what kind of document this is.",
+      "error": null
+    },
+    {
+      "id": "ask1",
+      "title": "Plain Verification Prompt",
+      "type": "ask",
+      "status": "done",
+      "facts": {},
+      "text": "The marksheet shows a total of 420 out of 600, which is 84.00%, and the result is PASS. The scholarship cutoff requires a 60% aggregate and ≥33% in every subject. Since 84.00% ≥ 60% and all individual subject marks (72, 70, 68, 70, 68, 72) are ≥ 33%, the student meets both criteria.\n\nDECISION: APPROVE",
+      "note": null,
+      "error": null
+    }
+  ]
+}

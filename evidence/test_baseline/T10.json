@@ -1,0 +1,27 @@
+{
+  "workflow": "Marksheet Baseline (Plain Prompt)",
+  "ranAt": "2026-12-28T14:43:41.950Z",
+  "decision": null,
+  "blocks": [
+    {
+      "id": "doc1",
+      "title": "Document 1",
+      "type": "document",
+      "status": "done",
+      "facts": {},
+      "text": "",
+      "note": "Not verified: the model was not asked what kind of document this is.",
+      "error": null
+    },
+    {
+      "id": "ask1",
+      "title": "Plain Verification Prompt",
+      "type": "ask",
+      "status": "done",
+      "facts": {},
+      "text": "The candidate's aggregate is 418/500 = 83.60%, which exceeds the 60% threshold, and every subject (EE201–EE205) shows a PASS status with no failing component. Both eligibility conditions are satisfied, so the marksheet is valid and qualifies for the scholarship.\n\nDECISION: APPROVE",
+      "note": null,
+      "error": null
+    }
+  ]
+}

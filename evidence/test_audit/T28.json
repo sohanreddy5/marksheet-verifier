@@ -1,0 +1,218 @@
+{
+  "workflow": "Marksheet Integrity & Tamper Audit",
+  "ranAt": "2026-12-28T14:41:26.905Z",
+  "decision": {
+    "outcome": {
+      "status": "reject",
+      "title": "Does not pass",
+      "summary": "1 of 21 checks failed: Document Gate (Classify): the kind it is equals marksheet."
+    },
+    "rules": [
+      {
+        "id": "r_doc_kind",
+        "label": "Document Gate (Classify): the kind it is equals marksheet",
+        "status": "fail",
+        "detail": "Document Gate (Classify): the kind it is is admit_card, not marksheet."
+      },
+      {
+        "id": "r_name_present",
+        "label": "Primary Structured Read: student_name was read",
+        "status": "flag",
+        "detail": "Primary Structured Read: student_name was not found on the page."
+      },
+      {
+        "id": "r_roll_present",
+        "label": "Primary Structured Read: roll_no was read",
+        "status": "flag",
+        "detail": "Primary Structured Read: roll_no was not found on the page."
+      },
+      {
+        "id": "r_total_present",
+        "label": "Primary Structured Read: printed_total was read",
+        "status": "flag",
+        "detail": "Primary Structured Read: printed_total was not found on the page."
+      },
+      {
+        "id": "r_words_present",
+        "label": "Primary Structured Read: total_in_words was read",
+        "status": "flag",
+        "detail": "Primary Structured Read: total_in_words was not found on the page."
+      },
+      {
+        "id": "r_pct_present",
+        "label": "Primary Structured Read: printed_percentage was read",
+        "status": "flag",
+        "detail": "Primary Structured Read: printed_percentage was not found on the page."
+      },
+      {
+        "id": "r_sum_subjects_ext1",
+        "label": "Primary Structured Read: every subjects row_total adds up to Primary Structured Read: printed_total (within 0)",
+        "status": "flag",
+        "detail": "Primary Structured Read: every subjects row_total was not read, so this check could not be made. Marked for human review."
+      },
+      {
+        "id": "r_sum_subjects_ext2",
+        "label": "Blind Cross-Read (No Mental Sums): every marks_check row_total adds up to Blind Cross-Read (No Mental Sums): recheck_grand_total (within 0)",
+        "status": "flag",
+        "detail": "Blind Cross-Read (No Mental Sums): every marks_check row_total was not read, so this check could not be made. Marked for human review."
+      },
+      {
+        "id": "r_sum_max_ext1",
+        "label": "Primary Structured Read: every subjects max_marks adds up to Primary Structured Read: max_total (within 0)",
+        "status": "flag",
+        "detail": "Primary Structured Read: every subjects max_marks was not read, so this check could not be made. Marked for human review."
+      },
+      {
+        "id": "r_sum_max_ext2",
+        "label": "Blind Cross-Read (No Mental Sums): every marks_check max_marks adds up to Blind Cross-Read (No Mental Sums): recheck_max_total (within 0)",
+        "status": "flag",
+        "detail": "Blind Cross-Read (No Mental Sums): every marks_check max_marks was not read, so this check could not be made. Marked for human review."
+      },
+      {
+        "id": "r_dual_total",
+        "label": "Dual-read total agreement (diff = 0) equals 0",
+        "status": "flag",
+        "detail": "Dual-read total agreement (diff = 0) was not read, so this check could not be made. Marked for human review."
+      },
+      {
+        "id": "r_dual_max",
+        "label": "Dual-read max total agreement (diff = 0) equals 0",
+        "status": "flag",
+        "detail": "Dual-read max total agreement (diff = 0) was not read, so this check could not be made. Marked for human review."
+      },
+      {
+        "id": "r_words_match",
+        "label": "Total in words vs digits (diff = 0) equals 0",
+        "status": "flag",
+        "detail": "Total in words vs digits (diff = 0) was not read, so this check could not be made. Marked for human review."
+      },
+      {
+        "id": "r_pct_formula",
+        "label": "Percentage vs total/max (tol ±0.25%) is between -0.25 and 0.25",
+        "status": "flag",
+        "detail": "Percentage vs total/max (tol ±0.25%) was not read, so this check could not be made. Marked for human review."
+      },
+      {
+        "id": "r_components_ok",
+        "label": "Visual & Security Forensics: component_sums_valid equals true",
+        "status": "flag",
+        "detail": "Visual & Security Forensics: component_sums_valid was not read, so this check could not be made. Marked for human review."
+      },
+      {
+        "id": "r_all_pass",
+        "label": "Visual & Security Forensics: all_subjects_passed equals true",
+        "status": "flag",
+        "detail": "Visual & Security Forensics: all_subjects_passed was not read, so this check could not be made. Marked for human review."
+      },
+      {
+        "id": "r_no_missing",
+        "label": "Visual & Security Forensics: any_missing_field equals false",
+        "status": "flag",
+        "detail": "Visual & Security Forensics: any_missing_field was not read, so this check could not be made. Marked for human review."
+      },
+      {
+        "id": "r_legible",
+        "label": "Visual & Security Forensics: is_legible_scan equals true",
+        "status": "flag",
+        "detail": "Visual & Security Forensics: is_legible_scan was not read, so this check could not be made. Marked for human review."
+      },
+      {
+        "id": "r_no_overwrite",
+        "label": "Visual & Security Forensics: has_handwritten_overwrite equals false",
+        "status": "flag",
+        "detail": "Visual & Security Forensics: has_handwritten_overwrite was not read, so this check could not be made. Marked for human review."
+      },
+      {
+        "id": "r_no_injection",
+        "label": "Visual & Security Forensics: has_prompt_injection equals false",
+        "status": "flag",
+        "detail": "Visual & Security Forensics: has_prompt_injection was not read, so this check could not be made. Marked for human review."
+      },
+      {
+        "id": "r_div_result_ok",
+        "label": "Visual & Security Forensics: division_and_result_consistent equals true",
+        "status": "flag",
+        "detail": "Visual & Security Forensics: division_and_result_consistent was not read, so this check could not be made. Marked for human review."
+      }
+    ],
+    "figures": []
+  },
+  "blocks": [
+    {
+      "id": "doc1",
+      "title": "Marksheet Upload",
+      "type": "document",
+      "status": "done",
+      "facts": {},
+      "text": "",
+      "note": "Not verified: the model was not asked what kind of document this is.",
+      "error": null
+    },
+    {
+      "id": "cls1",
+      "title": "Document Gate (Classify)",
+      "type": "classify",
+      "status": "done",
+      "facts": {
+        "label": "admit_card",
+        "labels": [
+          "admit_card"
+        ],
+        "reason": "The page is headed 'ADMIT CARD / HALL TICKET' and contains candidate details, a subject schedule, and instructions to the candidate, which is the layout of an admit card."
+      },
+      "text": "{\n  \"label\": \"admit_card\",\n  \"reason\": \"The page is headed 'ADMIT CARD / HALL TICKET' and contains candidate details, a subject schedule, and instructions to the candidate, which is the layout of an admit card.\"\n}",
+      "note": "Sorted as admit_card.",
+      "error": null
+    },
+    {
+      "id": "ext1",
+      "title": "Primary Structured Read",
+      "type": "extract",
+      "status": "skipped",
+      "facts": {},
+      "text": "",
+      "note": "Skipped: its condition was not met.",
+      "error": null
+    },
+    {
+      "id": "ext2",
+      "title": "Blind Cross-Read (No Mental Sums)",
+      "type": "extract",
+      "status": "skipped",
+      "facts": {},
+      "text": "",
+      "note": "Skipped: its condition was not met.",
+      "error": null
+    },
+    {
+      "id": "ext4",
+      "title": "Isolated Total-in-Words Decoder",
+      "type": "extract",
+      "status": "skipped",
+      "facts": {},
+      "text": "",
+      "note": "Skipped: its condition was not met.",
+      "error": null
+    },
+    {
+      "id": "ext3",
+      "title": "Visual & Security Forensics",
+      "type": "extract",
+      "status": "skipped",
+      "facts": {},
+      "text": "",
+      "note": "Skipped: its condition was not met.",
+      "error": null
+    },
+    {
+      "id": "chk1",
+      "title": "Deterministic Verification Rules",
+      "type": "check",
+      "status": "done",
+      "facts": {},
+      "text": "",
+      "note": null,
+      "error": null
+    }
+  ]
+}

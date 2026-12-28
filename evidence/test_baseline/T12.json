@@ -1,0 +1,27 @@
+{
+  "workflow": "Marksheet Baseline (Plain Prompt)",
+  "ranAt": "2026-12-28T14:43:58.651Z",
+  "decision": null,
+  "blocks": [
+    {
+      "id": "doc1",
+      "title": "Document 1",
+      "type": "document",
+      "status": "done",
+      "facts": {},
+      "text": "",
+      "note": "Not verified: the model was not asked what kind of document this is.",
+      "error": null
+    },
+    {
+      "id": "ask1",
+      "title": "Plain Verification Prompt",
+      "type": "ask",
+      "status": "done",
+      "facts": {},
+      "text": "The candidate has an aggregate of 83.00%, which is above the 60% threshold required for First Division. All subjects are passed (each with a minimum of 33% and a grade of A2). Therefore, the candidate meets both eligibility criteria for a scholarship.\n\nDECISION: APPROVE",
+      "note": null,
+      "error": null
+    }
+  ]
+}

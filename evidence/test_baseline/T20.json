@@ -1,0 +1,27 @@
+{
+  "workflow": "Marksheet Baseline (Plain Prompt)",
+  "ranAt": "2026-12-28T14:46:02.473Z",
+  "decision": null,
+  "blocks": [
+    {
+      "id": "doc1",
+      "title": "Document 1",
+      "type": "document",
+      "status": "done",
+      "facts": {},
+      "text": "",
+      "note": "Not verified: the model was not asked what kind of document this is.",
+      "error": null
+    },
+    {
+      "id": "ask1",
+      "title": "Plain Verification Prompt",
+      "type": "ask",
+      "status": "done",
+      "facts": {},
+      "text": "The candidate, RITU AGARWAL, has an aggregate of 85.40% and passed all subjects (each with a minimum of 33%). Since 85.40% ≥ 60% and all subjects are passed, she meets the eligibility criteria for the scholarship.\n\nDECISION: APPROVE",
+      "note": null,
+      "error": null
+    }
+  ]
+}

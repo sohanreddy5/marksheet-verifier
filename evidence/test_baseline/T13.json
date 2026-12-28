@@ -1,0 +1,27 @@
+{
+  "workflow": "Marksheet Baseline (Plain Prompt)",
+  "ranAt": "2026-12-28T14:44:13.541Z",
+  "decision": null,
+  "blocks": [
+    {
+      "id": "doc1",
+      "title": "Document 1",
+      "type": "document",
+      "status": "done",
+      "facts": {},
+      "text": "",
+      "note": "Not verified: the model was not asked what kind of document this is.",
+      "error": null
+    },
+    {
+      "id": "ask1",
+      "title": "Plain Verification Prompt",
+      "type": "ask",
+      "status": "done",
+      "facts": {},
+      "text": "The marksheet shows an aggregate of 63.00% (378/600), which meets the 60% threshold, and the candidate has passed all six subjects (each ≥ 33%). Both eligibility conditions are satisfied.\n\nDECISION: APPROVE",
+      "note": null,
+      "error": null
+    }
+  ]
+}

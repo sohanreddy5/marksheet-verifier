@@ -1,0 +1,27 @@
+{
+  "workflow": "Marksheet Baseline (Plain Prompt)",
+  "ranAt": "2026-12-28T14:46:59.018Z",
+  "decision": null,
+  "blocks": [
+    {
+      "id": "doc1",
+      "title": "Document 1",
+      "type": "document",
+      "status": "done",
+      "facts": {},
+      "text": "",
+      "note": "Not verified: the model was not asked what kind of document this is.",
+      "error": null
+    },
+    {
+      "id": "ask1",
+      "title": "Plain Verification Prompt",
+      "type": "ask",
+      "status": "done",
+      "facts": {},
+      "text": "The document provided is a **tuition and examination fee receipt**, not a marksheet. It contains no academic performance data — such as subject-wise marks, aggregate percentage, or pass/fail status — which are essential for determining eligibility for a scholarship based on 60% aggregate and passing all subjects.\n\nSince the marksheet is absent and no academic records are included, it cannot be evaluated for scholarship eligibility.\n\nDECISION: REJECT",
+      "note": null,
+      "error": null
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "workflow": "Marksheet Baseline (Plain Prompt)",
+  "ranAt": "2026-12-28T14:45:42.149Z",
+  "decision": null,
+  "blocks": [
+    {
+      "id": "doc1",
+      "title": "Document 1",
+      "type": "document",
+      "status": "done",
+      "facts": {},
+      "text": "",
+      "note": "Not verified: the model was not asked what kind of document this is.",
+      "error": null
+    },
+    {
+      "id": "ask1",
+      "title": "Plain Verification Prompt",
+      "type": "ask",
+      "status": "done",
+      "facts": {},
+      "text": "The marksheet shows a total of 386 out of 500 (77.2%), which exceeds the 60% aggregate scholarship cutoff. All five subjects (English Core, Mathematics, Physics, Chemistry, Computer Science) have marks of 78, 76, 78, 80, and 82 respectively, all of which are ≥33%, satisfying the per-subject requirement. Since both conditions are met, the document is valid and eligible for scholarship consideration.\n\nDECISION: APPROVE",
+      "note": null,
+      "error": null
+    }
+  ]
+}

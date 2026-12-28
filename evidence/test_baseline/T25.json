@@ -1,0 +1,27 @@
+{
+  "workflow": "Marksheet Baseline (Plain Prompt)",
+  "ranAt": "2026-12-28T14:46:38.721Z",
+  "decision": null,
+  "blocks": [
+    {
+      "id": "doc1",
+      "title": "Document 1",
+      "type": "document",
+      "status": "done",
+      "facts": {},
+      "text": "",
+      "note": "Not verified: the model was not asked what kind of document this is.",
+      "error": null
+    },
+    {
+      "id": "ask1",
+      "title": "Plain Verification Prompt",
+      "type": "ask",
+      "status": "done",
+      "facts": {},
+      "text": "The marksheet shows an aggregate of 75.20% (376/500), which exceeds the 60% scholarship cutoff. However, the Mathematics grade is E (26/100), which is below the 33% pass threshold required for every subject. Since the scholarship condition requires passing all subjects, the student fails that requirement despite meeting the aggregate threshold.\n\nDECISION: REVIEW",
+      "note": null,
+      "error": null
+    }
+  ]
+}

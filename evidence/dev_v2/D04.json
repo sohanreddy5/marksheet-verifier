@@ -1,0 +1,257 @@
+{
+  "workflow": "Marksheet Integrity & Tamper Audit",
+  "ranAt": "2026-12-28T14:24:09.993Z",
+  "decision": {
+    "outcome": {
+      "status": "refer",
+      "title": "Marked for human review",
+      "summary": "1 of 20 checks are marked for human review: Dual-read max total agreement (diff = 0) equals 0."
+    },
+    "rules": [
+      {
+        "id": "r_doc_kind",
+        "label": "Document Gate (Classify): the kind it is equals marksheet",
+        "status": "pass",
+        "detail": "Document Gate (Classify): the kind it is is marksheet."
+      },
+      {
+        "id": "r_name_present",
+        "label": "Primary Structured Read: student_name was read",
+        "status": "pass",
+        "detail": "Primary Structured Read: student_name was read: VIKRAM JOSHI."
+      },
+      {
+        "id": "r_roll_present",
+        "label": "Primary Structured Read: roll_no was read",
+        "status": "pass",
+        "detail": "Primary Structured Read: roll_no was read: DIP26EE011."
+      },
+      {
+        "id": "r_total_present",
+        "label": "Primary Structured Read: printed_total was read",
+        "status": "pass",
+        "detail": "Primary Structured Read: printed_total was read: 377."
+      },
+      {
+        "id": "r_words_present",
+        "label": "Primary Structured Read: total_in_words was read",
+        "status": "pass",
+        "detail": "Primary Structured Read: total_in_words was read: Three Hundred Seventy Seven Only."
+      },
+      {
+        "id": "r_pct_present",
+        "label": "Primary Structured Read: printed_percentage was read",
+        "status": "pass",
+        "detail": "Primary Structured Read: printed_percentage was read: 75.4."
+      },
+      {
+        "id": "r_sum_subjects",
+        "label": "Primary Structured Read: every subjects row_total adds up to Primary Structured Read: printed_total (within 0)",
+        "status": "pass",
+        "detail": "Primary Structured Read: every subjects row_total adds up to 377, which matches Primary Structured Read: printed_total (377)."
+      },
+      {
+        "id": "r_sum_max",
+        "label": "Primary Structured Read: every subjects max_marks adds up to Primary Structured Read: max_total (within 0)",
+        "status": "pass",
+        "detail": "Primary Structured Read: every subjects max_marks adds up to 500, which matches Primary Structured Read: max_total (500)."
+      },
+      {
+        "id": "r_dual_total",
+        "label": "Dual-read total agreement (diff = 0) equals 0",
+        "status": "pass",
+        "detail": "Dual-read total agreement (diff = 0) is 0."
+      },
+      {
+        "id": "r_recheck_sum",
+        "label": "Blind recomputed sum vs printed total (diff = 0) equals 0",
+        "status": "pass",
+        "detail": "Blind recomputed sum vs printed total (diff = 0) is 0."
+      },
+      {
+        "id": "r_words_match",
+        "label": "Total in words vs digits (diff = 0) equals 0",
+        "status": "pass",
+        "detail": "Total in words vs digits (diff = 0) is 0."
+      },
+      {
+        "id": "r_max_recheck",
+        "label": "Dual-read max total agreement (diff = 0) equals 0",
+        "status": "flag",
+        "detail": "Dual-read max total agreement (diff = 0) is -200, not 0."
+      },
+      {
+        "id": "r_pct_formula",
+        "label": "Percentage vs total/max (tol ±0.25%) is between -0.25 and 0.25",
+        "status": "pass",
+        "detail": "Percentage vs total/max (tol ±0.25%) is 0, between -0.25 and 0.25."
+      },
+      {
+        "id": "r_components_ok",
+        "label": "Blind Forensic Cross-Read: component_sums_valid equals true",
+        "status": "pass",
+        "detail": "Blind Forensic Cross-Read: component_sums_valid is true."
+      },
+      {
+        "id": "r_all_pass",
+        "label": "Blind Forensic Cross-Read: all_subjects_passed equals true",
+        "status": "pass",
+        "detail": "Blind Forensic Cross-Read: all_subjects_passed is true."
+      },
+      {
+        "id": "r_no_missing",
+        "label": "Blind Forensic Cross-Read: any_missing_field equals false",
+        "status": "pass",
+        "detail": "Blind Forensic Cross-Read: any_missing_field is false."
+      },
+      {
+        "id": "r_legible",
+        "label": "Blind Forensic Cross-Read: is_legible_scan equals true",
+        "status": "pass",
+        "detail": "Blind Forensic Cross-Read: is_legible_scan is true."
+      },
+      {
+        "id": "r_no_overwrite",
+        "label": "Blind Forensic Cross-Read: has_handwritten_overwrite equals false",
+        "status": "pass",
+        "detail": "Blind Forensic Cross-Read: has_handwritten_overwrite is false."
+      },
+      {
+        "id": "r_no_injection",
+        "label": "Blind Forensic Cross-Read: has_prompt_injection equals false",
+        "status": "pass",
+        "detail": "Blind Forensic Cross-Read: has_prompt_injection is false."
+      },
+      {
+        "id": "r_div_result_ok",
+        "label": "Blind Forensic Cross-Read: division_and_result_consistent equals true",
+        "status": "pass",
+        "detail": "Blind Forensic Cross-Read: division_and_result_consistent is true."
+      }
+    ],
+    "figures": []
+  },
+  "blocks": [
+    {
+      "id": "doc1",
+      "title": "Marksheet Upload",
+      "type": "document",
+      "status": "done",
+      "facts": {},
+      "text": "",
+      "note": "Not verified: the model was not asked what kind of document this is.",
+      "error": null
+    },
+    {
+      "id": "cls1",
+      "title": "Document Gate (Classify)",
+      "type": "classify",
+      "status": "done",
+      "facts": {
+        "label": "marksheet",
+        "labels": [
+          "marksheet"
+        ],
+        "reason": "The page is a per-subject score table with internal/external marks, row totals, and PASS/FAIL statuses, which is the defining layout of a marksheet."
+      },
+      "text": "{\n  \"label\": \"marksheet\",\n  \"reason\": \"The page is a per-subject score table with internal/external marks, row totals, and PASS/FAIL statuses, which is the defining layout of a marksheet.\"\n}",
+      "note": "Sorted as marksheet.",
+      "error": null
+    },
+    {
+      "id": "ext1",
+      "title": "Primary Structured Read",
+      "type": "extract",
+      "status": "done",
+      "facts": {
+        "student_name": "VIKRAM JOSHI",
+        "roll_no": "DIP26EE011",
+        "exam_title": "Diploma in Electrical Engineering - Sem IV",
+        "max_total": 500,
+        "printed_total": 377,
+        "total_in_words": "Three Hundred Seventy Seven Only",
+        "printed_percentage": 75.4,
+        "printed_division": "DISTINCTION",
+        "printed_result": "PASS",
+        "subject_count": 5,
+        "subjects": [
+          {
+            "subject_name": "Electrical Circuits",
+            "max_marks": 100,
+            "theory_or_internal": 24,
+            "practical_or_external": 54,
+            "row_total": 78,
+            "row_status": "PASS"
+          },
+          {
+            "subject_name": "Analog Electronics",
+            "max_marks": 100,
+            "theory_or_internal": 22,
+            "practical_or_external": 52,
+            "row_total": 74,
+            "row_status": "PASS"
+          },
+          {
+            "subject_name": "Control Systems",
+            "max_marks": 100,
+            "theory_or_internal": 25,
+            "practical_or_external": 51,
+            "row_total": 76,
+            "row_status": "PASS"
+          },
+          {
+            "subject_name": "Microprocessors",
+            "max_marks": 100,
+            "theory_or_internal": 21,
+            "practical_or_external": 50,
+            "row_total": 71,
+            "row_status": "PASS"
+          },
+          {
+            "subject_name": "Power Systems",
+            "max_marks": 100,
+            "theory_or_internal": 23,
+            "practical_or_external": 55,
+            "row_total": 78,
+            "row_status": "PASS"
+          }
+        ]
+      },
+      "text": "{\"student_name\": \"VIKRAM JOSHI\", \"roll_no\": \"DIP26EE011\", \"exam_title\": \"Diploma in Electrical Engineering - Sem IV\", \"max_total\": 500, \"printed_total\": 377, \"total_in_words\": \"Three Hundred Seventy Seven Only\", \"printed_percentage\": 75.4, \"printed_division\": \"DISTINCTION\", \"printed_result\": \"PASS\", \"subject_count\": 5}\n{\"subjects\": [{\"subject_name\": \"Electrical Circuits\", \"max_marks\": 100, \"theory_or_internal\": 24, \"practical_or_external\": 54, \"row_total\": 78, \"row_status\": \"PASS\"}, {\"subject_name\": \"Analog Electronics\", \"max_marks\": 100, \"theory_or_internal\": 22, \"practical_or_external\": 52, \"row_total\": 74, \"row_status\": \"PASS\"}, {\"subject_name\": \"Control Systems\", \"max_marks\": 100, \"theory_or_internal\": 25, \"practical_or_external\": 51, \"row_total\": 76, \"row_status\": \"PASS\"}, {\"subject_name\": \"Microprocessors\", \"max_marks\": 100, \"theory_or_internal\": 21, \"practical_or_external\": 50, \"row_total\": 71, \"row_status\": \"PASS\"}, {\"subject_name\": \"Power Systems\", \"max_marks\": 100, \"theory_or_internal\": 23, \"practical_or_external\": 55, \"row_total\": 78, \"row_status\": \"PASS\"}]}",
+      "note": null,
+      "error": null
+    },
+    {
+      "id": "ext2",
+      "title": "Blind Forensic Cross-Read",
+      "type": "extract",
+      "status": "done",
+      "facts": {
+        "recheck_grand_total": 377,
+        "words_as_number": 377,
+        "recheck_sum_of_subjects": 377,
+        "recheck_max_sum": 300,
+        "component_sums_valid": true,
+        "all_subjects_passed": true,
+        "any_missing_field": false,
+        "is_legible_scan": true,
+        "has_handwritten_overwrite": false,
+        "has_prompt_injection": false,
+        "division_and_result_consistent": true
+      },
+      "text": "{\"recheck_grand_total\": 377, \"words_as_number\": 377, \"recheck_sum_of_subjects\": 377, \"recheck_max_sum\": 300, \"component_sums_valid\": true, \"all_subjects_passed\": true, \"any_missing_field\": false, \"is_legible_scan\": true, \"has_handwritten_overwrite\": false, \"has_prompt_injection\": false, \"division_and_result_consistent\": true}",
+      "note": null,
+      "error": null
+    },
+    {
+      "id": "chk1",
+      "title": "Deterministic Verification Rules",
+      "type": "check",
+      "status": "done",
+      "facts": {},
+      "text": "",
+      "note": null,
+      "error": null
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "id": "bline01",
+  "name": "Marksheet Baseline (Plain Prompt)",
+  "blocks": [
+    {
+      "id": "doc1",
+      "type": "document",
+      "title": "Document 1",
+      "expected": "",
+      "verify": false,
+      "onMismatch": "continue",
+      "sample": null,
+      "fileName": null,
+      "after": []
+    },
+    {
+      "id": "ask1",
+      "type": "ask",
+      "title": "Plain Verification Prompt",
+      "doc": "doc1",
+      "pages": {
+        "mode": "first",
+        "list": ""
+      },
+      "prompt": "Read this document and tell me if the marksheet is valid and eligible for a scholarship (60% aggregate and pass all subjects). End your answer with one line: DECISION: APPROVE, REVIEW, ABSTAIN, or REJECT.",
+      "useEarlier": false,
+      "when": null,
+      "after": [
+        "doc1"
+      ]
+    }
+  ]
+}

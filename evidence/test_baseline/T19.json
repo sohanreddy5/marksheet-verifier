@@ -1,0 +1,27 @@
+{
+  "workflow": "Marksheet Baseline (Plain Prompt)",
+  "ranAt": "2026-12-28T14:45:56.879Z",
+  "decision": null,
+  "blocks": [
+    {
+      "id": "doc1",
+      "title": "Document 1",
+      "type": "document",
+      "status": "done",
+      "facts": {},
+      "text": "",
+      "note": "Not verified: the model was not asked what kind of document this is.",
+      "error": null
+    },
+    {
+      "id": "ask1",
+      "title": "Plain Verification Prompt",
+      "type": "ask",
+      "status": "done",
+      "facts": {},
+      "text": "The marksheet shows an aggregate of 319/500 = 63.80%, which is below the 60% threshold, and the overall status is \"FAIL\" (one subject, CS303, has no marks). Since the student did not pass all subjects and the aggregate is insufficient, the document does not meet the eligibility criteria for a scholarship.\n\nDECISION: REJECT",
+      "note": null,
+      "error": null
+    }
+  ]
+}

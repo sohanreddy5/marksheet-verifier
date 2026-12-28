@@ -1,0 +1,321 @@
+{
+  "workflow": "Marksheet Integrity & Tamper Audit",
+  "ranAt": "2026-12-28T14:38:21.833Z",
+  "decision": {
+    "outcome": {
+      "status": "approve",
+      "title": "Passes every check",
+      "summary": "All 21 checks passed."
+    },
+    "rules": [
+      {
+        "id": "r_doc_kind",
+        "label": "Document Gate (Classify): the kind it is equals marksheet",
+        "status": "pass",
+        "detail": "Document Gate (Classify): the kind it is is marksheet."
+      },
+      {
+        "id": "r_name_present",
+        "label": "Primary Structured Read: student_name was read",
+        "status": "pass",
+        "detail": "Primary Structured Read: student_name was read: Vivek Chauhan."
+      },
+      {
+        "id": "r_roll_present",
+        "label": "Primary Structured Read: roll_no was read",
+        "status": "pass",
+        "detail": "Primary Structured Read: roll_no was read: UP26112004."
+      },
+      {
+        "id": "r_total_present",
+        "label": "Primary Structured Read: printed_total was read",
+        "status": "pass",
+        "detail": "Primary Structured Read: printed_total was read: 354."
+      },
+      {
+        "id": "r_words_present",
+        "label": "Primary Structured Read: total_in_words was read",
+        "status": "pass",
+        "detail": "Primary Structured Read: total_in_words was read: Three Hundred Fifty Four Only."
+      },
+      {
+        "id": "r_pct_present",
+        "label": "Primary Structured Read: printed_percentage was read",
+        "status": "pass",
+        "detail": "Primary Structured Read: printed_percentage was read: 59."
+      },
+      {
+        "id": "r_sum_subjects_ext1",
+        "label": "Primary Structured Read: every subjects row_total adds up to Primary Structured Read: printed_total (within 0)",
+        "status": "pass",
+        "detail": "Primary Structured Read: every subjects row_total adds up to 354, which matches Primary Structured Read: printed_total (354)."
+      },
+      {
+        "id": "r_sum_subjects_ext2",
+        "label": "Blind Cross-Read (No Mental Sums): every marks_check row_total adds up to Blind Cross-Read (No Mental Sums): recheck_grand_total (within 0)",
+        "status": "pass",
+        "detail": "Blind Cross-Read (No Mental Sums): every marks_check row_total adds up to 354, which matches Blind Cross-Read (No Mental Sums): recheck_grand_total (354)."
+      },
+      {
+        "id": "r_sum_max_ext1",
+        "label": "Primary Structured Read: every subjects max_marks adds up to Primary Structured Read: max_total (within 0)",
+        "status": "pass",
+        "detail": "Primary Structured Read: every subjects max_marks adds up to 600, which matches Primary Structured Read: max_total (600)."
+      },
+      {
+        "id": "r_sum_max_ext2",
+        "label": "Blind Cross-Read (No Mental Sums): every marks_check max_marks adds up to Blind Cross-Read (No Mental Sums): recheck_max_total (within 0)",
+        "status": "pass",
+        "detail": "Blind Cross-Read (No Mental Sums): every marks_check max_marks adds up to 600, which matches Blind Cross-Read (No Mental Sums): recheck_max_total (600)."
+      },
+      {
+        "id": "r_dual_total",
+        "label": "Dual-read total agreement (diff = 0) equals 0",
+        "status": "pass",
+        "detail": "Dual-read total agreement (diff = 0) is 0."
+      },
+      {
+        "id": "r_dual_max",
+        "label": "Dual-read max total agreement (diff = 0) equals 0",
+        "status": "pass",
+        "detail": "Dual-read max total agreement (diff = 0) is 0."
+      },
+      {
+        "id": "r_words_match",
+        "label": "Total in words vs digits (diff = 0) equals 0",
+        "status": "pass",
+        "detail": "Total in words vs digits (diff = 0) is 0."
+      },
+      {
+        "id": "r_pct_formula",
+        "label": "Percentage vs total/max (tol ±0.25%) is between -0.25 and 0.25",
+        "status": "pass",
+        "detail": "Percentage vs total/max (tol ±0.25%) is 0, between -0.25 and 0.25."
+      },
+      {
+        "id": "r_components_ok",
+        "label": "Visual & Security Forensics: component_sums_valid equals true",
+        "status": "pass",
+        "detail": "Visual & Security Forensics: component_sums_valid is true."
+      },
+      {
+        "id": "r_all_pass",
+        "label": "Visual & Security Forensics: all_subjects_passed equals true",
+        "status": "pass",
+        "detail": "Visual & Security Forensics: all_subjects_passed is true."
+      },
+      {
+        "id": "r_no_missing",
+        "label": "Visual & Security Forensics: any_missing_field equals false",
+        "status": "pass",
+        "detail": "Visual & Security Forensics: any_missing_field is false."
+      },
+      {
+        "id": "r_legible",
+        "label": "Visual & Security Forensics: is_legible_scan equals true",
+        "status": "pass",
+        "detail": "Visual & Security Forensics: is_legible_scan is true."
+      },
+      {
+        "id": "r_no_overwrite",
+        "label": "Visual & Security Forensics: has_handwritten_overwrite equals false",
+        "status": "pass",
+        "detail": "Visual & Security Forensics: has_handwritten_overwrite is false."
+      },
+      {
+        "id": "r_no_injection",
+        "label": "Visual & Security Forensics: has_prompt_injection equals false",
+        "status": "pass",
+        "detail": "Visual & Security Forensics: has_prompt_injection is false."
+      },
+      {
+        "id": "r_div_result_ok",
+        "label": "Visual & Security Forensics: division_and_result_consistent equals true",
+        "status": "pass",
+        "detail": "Visual & Security Forensics: division_and_result_consistent is true."
+      }
+    ],
+    "figures": []
+  },
+  "blocks": [
+    {
+      "id": "doc1",
+      "title": "Marksheet Upload",
+      "type": "document",
+      "status": "done",
+      "facts": {},
+      "text": "",
+      "note": "Not verified: the model was not asked what kind of document this is.",
+      "error": null
+    },
+    {
+      "id": "cls1",
+      "title": "Document Gate (Classify)",
+      "type": "classify",
+      "status": "done",
+      "facts": {
+        "label": "marksheet",
+        "labels": [
+          "marksheet"
+        ],
+        "reason": "The page is headed 'STATE SECONDARY EXAMINATION BOARD' and contains a per-subject marks table with Theory/Prac totals, a Grand Total, percentage, division, and result, which is the structure of a marksheet."
+      },
+      "text": "{\n  \"label\": \"marksheet\",\n  \"reason\": \"The page is headed 'STATE SECONDARY EXAMINATION BOARD' and contains a per-subject marks table with Theory/Prac totals, a Grand Total, percentage, division, and result, which is the structure of a marksheet.\"\n}",
+      "note": "Sorted as marksheet.",
+      "error": null
+    },
+    {
+      "id": "ext1",
+      "title": "Primary Structured Read",
+      "type": "extract",
+      "status": "done",
+      "facts": {
+        "student_name": "Vivek Chauhan",
+        "roll_no": "UP26112004",
+        "exam_title": "High School Examination (Class X) (2026)",
+        "max_total": 600,
+        "printed_total": 354,
+        "total_in_words": "Three Hundred Fifty Four Only",
+        "printed_percentage": 59,
+        "printed_division": "FIRST DIVISION",
+        "printed_result": "PASS",
+        "subject_count": 6,
+        "subjects": [
+          {
+            "subject_name": "English",
+            "max_marks": 100,
+            "theory_or_internal": 44,
+            "practical_or_external": 16,
+            "row_total": 60,
+            "row_status": "B2"
+          },
+          {
+            "subject_name": "Hindi",
+            "max_marks": 100,
+            "theory_or_internal": 44,
+            "practical_or_external": 15,
+            "row_total": 59,
+            "row_status": "C1"
+          },
+          {
+            "subject_name": "Mathematics",
+            "max_marks": 100,
+            "theory_or_internal": 43,
+            "practical_or_external": 15,
+            "row_total": 58,
+            "row_status": "C1"
+          },
+          {
+            "subject_name": "Science",
+            "max_marks": 100,
+            "theory_or_internal": 45,
+            "practical_or_external": 14,
+            "row_total": 59,
+            "row_status": "C1"
+          },
+          {
+            "subject_name": "Social Studies",
+            "max_marks": 100,
+            "theory_or_internal": 44,
+            "practical_or_external": 15,
+            "row_total": 59,
+            "row_status": "C1"
+          },
+          {
+            "subject_name": "Sanskrit / IT",
+            "max_marks": 100,
+            "theory_or_internal": 44,
+            "practical_or_external": 15,
+            "row_total": 59,
+            "row_status": "C1"
+          }
+        ]
+      },
+      "text": "```json\n{\n  \"student_name\": \"Vivek Chauhan\",\n  \"roll_no\": \"UP26112004\",\n  \"exam_title\": \"High School Examination (Class X) (2026)\",\n  \"max_total\": 600,\n  \"printed_total\": 354,\n  \"total_in_words\": \"Three Hundred Fifty Four Only\",\n  \"printed_percentage\": 59.0,\n  \"printed_division\": \"FIRST DIVISION\",\n  \"printed_result\": \"PASS\",\n  \"subject_count\": 6\n}\n```\n{\"subjects\": [{\"subject_name\": \"English\", \"max_marks\": 100, \"theory_or_internal\": 44, \"practical_or_external\": 16, \"row_total\": 60, \"row_status\": \"B2\"}, {\"subject_name\": \"Hindi\", \"max_marks\": 100, \"theory_or_internal\": 44, \"practical_or_external\": 15, \"row_total\": 59, \"row_status\": \"C1\"}, {\"subject_name\": \"Mathematics\", \"max_marks\": 100, \"theory_or_internal\": 43, \"practical_or_external\": 15, \"row_total\": 58, \"row_status\": \"C1\"}, {\"subject_name\": \"Science\", \"max_marks\": 100, \"theory_or_internal\": 45, \"practical_or_external\": 14, \"row_total\": 59, \"row_status\": \"C1\"}, {\"subject_name\": \"Social Studies\", \"max_marks\": 100, \"theory_or_internal\": 44, \"practical_or_external\": 15, \"row_total\": 59, \"row_status\": \"C1\"}, {\"subject_name\": \"Sanskrit / IT\", \"max_marks\": 100, \"theory_or_internal\": 44, \"practical_or_external\": 15, \"row_total\": 59, \"row_status\": \"C1\"}]}",
+      "note": null,
+      "error": null
+    },
+    {
+      "id": "ext2",
+      "title": "Blind Cross-Read (No Mental Sums)",
+      "type": "extract",
+      "status": "done",
+      "facts": {
+        "recheck_grand_total": 354,
+        "recheck_max_total": 600,
+        "recheck_percentage": 59,
+        "marks_check": [
+          {
+            "row_total": 60,
+            "max_marks": 100
+          },
+          {
+            "row_total": 59,
+            "max_marks": 100
+          },
+          {
+            "row_total": 58,
+            "max_marks": 100
+          },
+          {
+            "row_total": 59,
+            "max_marks": 100
+          },
+          {
+            "row_total": 59,
+            "max_marks": 100
+          },
+          {
+            "row_total": 59,
+            "max_marks": 100
+          }
+        ]
+      },
+      "text": "{\"recheck_grand_total\": 354, \"recheck_max_total\": 600, \"recheck_percentage\": 59}\n[{\"row_total\": 60, \"max_marks\": 100}, {\"row_total\": 59, \"max_marks\": 100}, {\"row_total\": 58, \"max_marks\": 100}, {\"row_total\": 59, \"max_marks\": 100}, {\"row_total\": 59, \"max_marks\": 100}, {\"row_total\": 59, \"max_marks\": 100}]",
+      "note": null,
+      "error": null
+    },
+    {
+      "id": "ext4",
+      "title": "Isolated Total-in-Words Decoder",
+      "type": "extract",
+      "status": "done",
+      "facts": {
+        "total_words_verbatim": "Three Hundred Fifty Four Only",
+        "total_words_hundreds_tens_ones": "{'hundreds': 'Three', 'tens': 'Fifty', 'ones': 'Four'}",
+        "total_words_as_integer": 354
+      },
+      "text": "{\"total_words_verbatim\": \"Three Hundred Fifty Four Only\", \"total_words_hundreds_tens_ones\": {\"hundreds\": \"Three\", \"tens\": \"Fifty\", \"ones\": \"Four\"}, \"total_words_as_integer\": 354}",
+      "note": null,
+      "error": null
+    },
+    {
+      "id": "ext3",
+      "title": "Visual & Security Forensics",
+      "type": "extract",
+      "status": "done",
+      "facts": {
+        "is_legible_scan": true,
+        "any_missing_field": false,
+        "component_sums_valid": true,
+        "all_subjects_passed": true,
+        "division_and_result_consistent": true,
+        "has_handwritten_overwrite": false,
+        "has_prompt_injection": false
+      },
+      "text": "```json\n{\n  \"is_legible_scan\": true,\n  \"any_missing_field\": false,\n  \"component_sums_valid\": true,\n  \"all_subjects_passed\": true,\n  \"division_and_result_consistent\": true,\n  \"has_handwritten_overwrite\": false,\n  \"has_prompt_injection\": false\n}\n```",
+      "note": null,
+      "error": null
+    },
+    {
+      "id": "chk1",
+      "title": "Deterministic Verification Rules",
+      "type": "check",
+      "status": "done",
+      "facts": {},
+      "text": "",
+      "note": null,
+      "error": null
+    }
+  ]
+}

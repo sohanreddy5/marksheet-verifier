@@ -1,0 +1,27 @@
+{
+  "workflow": "Marksheet Baseline (Plain Prompt)",
+  "ranAt": "2026-12-28T14:46:08.653Z",
+  "decision": null,
+  "blocks": [
+    {
+      "id": "doc1",
+      "title": "Document 1",
+      "type": "document",
+      "status": "done",
+      "facts": {},
+      "text": "",
+      "note": "Not verified: the model was not asked what kind of document this is.",
+      "error": null
+    },
+    {
+      "id": "ask1",
+      "title": "Plain Verification Prompt",
+      "type": "ask",
+      "status": "done",
+      "facts": {},
+      "text": "The marksheet shows an aggregate of 73.00% (438/600), which exceeds the 60% threshold, and every subject grade is B1 (pass), so the candidate meets both eligibility conditions. The document is also a verified mock seal, so it is a valid, admissible record.\n\nDECISION: APPROVE",
+      "note": null,
+      "error": null
+    }
+  ]
+}

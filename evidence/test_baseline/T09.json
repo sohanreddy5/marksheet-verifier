@@ -1,0 +1,27 @@
+{
+  "workflow": "Marksheet Baseline (Plain Prompt)",
+  "ranAt": "2026-12-28T14:43:37.554Z",
+  "decision": null,
+  "blocks": [
+    {
+      "id": "doc1",
+      "title": "Document 1",
+      "type": "document",
+      "status": "done",
+      "facts": {},
+      "text": "",
+      "note": "Not verified: the model was not asked what kind of document this is.",
+      "error": null
+    },
+    {
+      "id": "ask1",
+      "title": "Plain Verification Prompt",
+      "type": "ask",
+      "status": "done",
+      "facts": {},
+      "text": "The marksheet shows an aggregate of 60.80%, which meets the 60% scholarship cutoff. However, the result is PASS, but the scholarship condition requires passing all subjects (≥33% in every subject). The grades are: English Core (B2), Mathematics (C1), Physics (C1), Chemistry (C1), Computer Science (C1). Since C1 is below the 33% threshold, the student does not meet the requirement to pass all subjects.\n\nDECISION: REVIEW",
+      "note": null,
+      "error": null
+    }
+  ]
+}
